@@ -1,0 +1,8 @@
+venv/
+.env
+*.crt
+__pycache__/
+*.pyc
+db.sqlite3
+*.pkl
+test_meko.py

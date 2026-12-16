@@ -1,0 +1,3001 @@
+amount,transaction_type,location,is_fraud
+15895,Card,Mumbai,0
+960,UPI,Unknown,0
+76920,Bank Transfer,Hyderabad,0
+54986,UPI,Unknown,0
+6365,UPI,Hyderabad,0
+82486,Card,Delhi,0
+37294,Card,Mumbai,0
+87598,Card,Unknown,1
+44231,Card,Delhi,0
+60363,Bank Transfer,Delhi,0
+16123,Bank Transfer,Unknown,1
+41190,Bank Transfer,Unknown,1
+67321,Card,Delhi,0
+64920,Card,Hyderabad,0
+869,Card,Delhi,0
+59835,Bank Transfer,Unknown,1
+63055,Card,Delhi,0
+65025,UPI,Hyderabad,0
+68069,UPI,Mumbai,0
+5411,Card,Mumbai,0
+83204,UPI,Delhi,0
+53807,UPI,Hyderabad,0
+85405,Bank Transfer,Mumbai,0
+28793,Card,Delhi,0
+72032,Card,Delhi,0
+93116,Bank Transfer,Hyderabad,1
+25758,UPI,Unknown,0
+84578,UPI,Delhi,0
+18531,Card,Unknown,0
+2847,UPI,Unknown,0
+59250,Bank Transfer,Mumbai,0
+65825,Bank Transfer,Unknown,1
+84754,Card,Hyderabad,0
+35873,Bank Transfer,Mumbai,0
+67535,Bank Transfer,Mumbai,0
+56986,Card,Mumbai,0
+66903,Bank Transfer,Delhi,0
+31651,Bank Transfer,Delhi,0
+11494,Bank Transfer,Unknown,1
+69192,UPI,Mumbai,0
+3990,Card,Mumbai,0
+41706,Card,Hyderabad,0
+96376,Card,Unknown,1
+80138,UPI,Hyderabad,0
+87413,UPI,Unknown,1
+10727,Card,Unknown,0
+8892,UPI,Delhi,0
+74069,Card,Delhi,0
+43101,UPI,Hyderabad,0
+76652,Bank Transfer,Unknown,1
+23997,Bank Transfer,Mumbai,0
+68248,Card,Delhi,0
+23583,UPI,Mumbai,0
+48655,UPI,Hyderabad,0
+17259,Bank Transfer,Delhi,0
+80177,Bank Transfer,Delhi,0
+36020,UPI,Unknown,0
+92167,UPI,Hyderabad,1
+67221,UPI,Unknown,0
+69579,UPI,Delhi,0
+89575,UPI,Hyderabad,0
+19557,UPI,Delhi,0
+66657,Card,Hyderabad,0
+77289,UPI,Delhi,0
+79053,Bank Transfer,Mumbai,0
+53095,Card,Mumbai,0
+40857,UPI,Unknown,0
+9792,Bank Transfer,Mumbai,0
+45858,Card,Delhi,0
+72509,Bank Transfer,Delhi,0
+71311,UPI,Mumbai,0
+65797,UPI,Unknown,0
+37165,UPI,Mumbai,0
+92193,UPI,Hyderabad,1
+99399,Card,Hyderabad,1
+32706,Card,Hyderabad,0
+11634,Bank Transfer,Mumbai,0
+94763,UPI,Mumbai,1
+40497,Bank Transfer,Mumbai,0
+91487,Card,Hyderabad,1
+1116,UPI,Unknown,0
+89889,UPI,Delhi,0
+55691,Card,Mumbai,0
+89912,Card,Unknown,1
+23347,Card,Delhi,0
+24400,Card,Delhi,0
+74165,Card,Delhi,0
+82898,UPI,Unknown,1
+9368,Card,Unknown,0
+86907,UPI,Hyderabad,0
+12285,UPI,Unknown,0
+63804,Card,Unknown,0
+86879,Card,Unknown,1
+39199,UPI,Delhi,0
+8671,Card,Mumbai,0
+38144,Card,Hyderabad,0
+51314,Card,Mumbai,0
+61328,Bank Transfer,Mumbai,0
+49084,UPI,Unknown,0
+40874,Bank Transfer,Hyderabad,0
+2668,Card,Mumbai,0
+62692,Bank Transfer,Mumbai,0
+67663,Card,Hyderabad,0
+2795,Bank Transfer,Unknown,1
+48290,Card,Mumbai,0
+5358,Bank Transfer,Delhi,0
+87638,Bank Transfer,Mumbai,0
+39604,Bank Transfer,Delhi,0
+33259,UPI,Unknown,0
+14086,Bank Transfer,Mumbai,0
+61958,UPI,Hyderabad,0
+12766,Card,Hyderabad,0
+38760,Bank Transfer,Mumbai,0
+3661,Card,Unknown,0
+26954,Card,Unknown,0
+64605,Bank Transfer,Hyderabad,0
+52351,UPI,Mumbai,0
+22762,Bank Transfer,Unknown,1
+8492,Card,Hyderabad,0
+30635,Card,Delhi,0
+78703,Bank Transfer,Mumbai,0
+52356,UPI,Delhi,0
+89235,UPI,Delhi,0
+35322,Card,Unknown,0
+77473,Card,Unknown,1
+79675,UPI,Unknown,1
+96454,Bank Transfer,Mumbai,1
+84751,Card,Delhi,0
+63435,UPI,Mumbai,0
+11065,Card,Unknown,0
+24638,Bank Transfer,Delhi,0
+70692,UPI,Mumbai,0
+98118,Card,Mumbai,1
+8210,Bank Transfer,Hyderabad,0
+79409,Card,Mumbai,0
+27366,Bank Transfer,Unknown,1
+53092,Bank Transfer,Mumbai,0
+83048,UPI,Delhi,0
+98906,Bank Transfer,Mumbai,1
+7010,Card,Hyderabad,0
+91082,Bank Transfer,Delhi,1
+306,Bank Transfer,Delhi,0
+87154,UPI,Hyderabad,0
+87997,Bank Transfer,Unknown,1
+23519,Bank Transfer,Delhi,0
+50736,Card,Unknown,0
+50115,UPI,Delhi,0
+54368,UPI,Delhi,0
+88039,UPI,Unknown,1
+18241,Bank Transfer,Delhi,0
+80456,UPI,Unknown,1
+72010,Bank Transfer,Hyderabad,0
+56144,Bank Transfer,Unknown,1
+67314,Card,Hyderabad,0
+33927,Card,Delhi,0
+55920,Card,Unknown,0
+62723,Card,Delhi,0
+81834,Card,Unknown,1
+75550,Bank Transfer,Hyderabad,0
+93526,Bank Transfer,Hyderabad,1
+22399,UPI,Unknown,0
+43685,Bank Transfer,Hyderabad,0
+64144,Bank Transfer,Delhi,0
+42657,Card,Delhi,0
+49180,Bank Transfer,Mumbai,0
+2793,Card,Hyderabad,0
+95103,UPI,Delhi,1
+95359,UPI,Unknown,1
+69263,Bank Transfer,Hyderabad,0
+26039,UPI,Delhi,0
+49025,Bank Transfer,Hyderabad,0
+43041,UPI,Unknown,0
+21934,Card,Delhi,0
+18147,Card,Mumbai,0
+26205,Card,Mumbai,0
+75866,Card,Hyderabad,0
+15807,Bank Transfer,Unknown,1
+22076,UPI,Delhi,0
+44362,Bank Transfer,Unknown,1
+23876,Card,Delhi,0
+30180,Bank Transfer,Hyderabad,0
+66942,UPI,Delhi,0
+61473,Bank Transfer,Unknown,1
+6876,UPI,Unknown,0
+92887,Bank Transfer,Hyderabad,1
+55116,UPI,Unknown,0
+9574,UPI,Delhi,0
+58153,Card,Hyderabad,0
+22059,UPI,Delhi,0
+5630,Card,Unknown,0
+94956,Card,Hyderabad,1
+3848,Card,Delhi,0
+97604,Bank Transfer,Unknown,1
+98198,Bank Transfer,Unknown,1
+13645,Bank Transfer,Mumbai,0
+66299,Bank Transfer,Unknown,1
+34866,UPI,Delhi,0
+73630,UPI,Hyderabad,0
+93657,Bank Transfer,Mumbai,1
+61187,UPI,Unknown,0
+95939,UPI,Unknown,1
+68940,Card,Unknown,0
+54484,Card,Delhi,0
+51105,Card,Mumbai,0
+46676,Card,Delhi,0
+39453,UPI,Mumbai,0
+62103,Bank Transfer,Hyderabad,0
+83311,UPI,Delhi,0
+52833,UPI,Delhi,0
+65418,UPI,Hyderabad,0
+89574,Card,Mumbai,0
+23764,Card,Unknown,0
+67272,Card,Hyderabad,0
+85716,Bank Transfer,Unknown,1
+93364,UPI,Unknown,1
+26836,Bank Transfer,Hyderabad,0
+94309,Card,Mumbai,1
+954,Bank Transfer,Unknown,1
+90184,UPI,Hyderabad,1
+38723,UPI,Delhi,0
+7492,Card,Delhi,0
+55780,Card,Delhi,0
+46817,Bank Transfer,Hyderabad,0
+87192,Card,Delhi,0
+50959,Card,Unknown,0
+26409,UPI,Delhi,0
+87555,Card,Delhi,0
+63834,Card,Unknown,0
+70567,UPI,Delhi,0
+52762,UPI,Unknown,0
+98606,Bank Transfer,Delhi,1
+12788,Card,Unknown,0
+25442,UPI,Delhi,0
+37257,Bank Transfer,Unknown,1
+67963,Bank Transfer,Hyderabad,0
+52183,Card,Unknown,0
+65833,Card,Delhi,0
+89145,Bank Transfer,Delhi,0
+34798,UPI,Mumbai,0
+80723,Bank Transfer,Unknown,1
+22771,Card,Hyderabad,0
+25284,UPI,Unknown,0
+93484,UPI,Unknown,1
+42207,Bank Transfer,Hyderabad,0
+86302,Card,Unknown,1
+51763,Bank Transfer,Hyderabad,0
+15808,Bank Transfer,Hyderabad,0
+92006,Bank Transfer,Unknown,1
+49911,UPI,Unknown,0
+2911,UPI,Delhi,0
+56350,Card,Delhi,0
+72182,Card,Mumbai,0
+34854,Bank Transfer,Mumbai,0
+95842,Bank Transfer,Unknown,1
+11511,Bank Transfer,Hyderabad,0
+3011,Card,Mumbai,0
+67370,UPI,Unknown,0
+83863,UPI,Mumbai,0
+8780,Bank Transfer,Hyderabad,0
+84996,Bank Transfer,Unknown,1
+83979,Bank Transfer,Hyderabad,0
+71395,Bank Transfer,Unknown,1
+88714,Card,Mumbai,0
+11211,UPI,Delhi,0
+37604,Bank Transfer,Mumbai,0
+1902,Card,Mumbai,0
+8255,Bank Transfer,Delhi,0
+73756,Bank Transfer,Delhi,0
+39484,UPI,Unknown,0
+47354,Bank Transfer,Unknown,1
+22018,UPI,Hyderabad,0
+86081,UPI,Hyderabad,0
+60813,UPI,Mumbai,0
+30406,Card,Delhi,0
+16746,Card,Hyderabad,0
+46943,UPI,Mumbai,0
+96701,Bank Transfer,Delhi,1
+90835,UPI,Unknown,1
+16471,Bank Transfer,Mumbai,0
+77471,UPI,Unknown,1
+2149,Bank Transfer,Hyderabad,0
+31716,Card,Hyderabad,0
+21032,Bank Transfer,Delhi,0
+29955,UPI,Mumbai,0
+61534,Card,Unknown,0
+72794,Bank Transfer,Delhi,0
+43116,Bank Transfer,Hyderabad,0
+7500,Bank Transfer,Hyderabad,0
+42742,Bank Transfer,Mumbai,0
+15251,Bank Transfer,Unknown,1
+51507,Card,Mumbai,0
+66790,Card,Unknown,0
+4599,Card,Unknown,0
+6395,Card,Mumbai,0
+59140,UPI,Delhi,0
+12283,Card,Mumbai,0
+29399,Bank Transfer,Mumbai,0
+12974,Bank Transfer,Hyderabad,0
+32811,Card,Hyderabad,0
+5639,Bank Transfer,Mumbai,0
+53451,Card,Mumbai,0
+61367,Bank Transfer,Hyderabad,0
+48454,UPI,Unknown,0
+2657,UPI,Mumbai,0
+38460,Card,Delhi,0
+82118,Card,Delhi,0
+2300,Card,Delhi,0
+68597,Bank Transfer,Mumbai,0
+47075,Card,Unknown,0
+21457,UPI,Unknown,0
+77605,Bank Transfer,Hyderabad,0
+2969,Card,Mumbai,0
+61235,Bank Transfer,Unknown,1
+50208,Bank Transfer,Mumbai,0
+94279,Card,Hyderabad,1
+90372,Bank Transfer,Hyderabad,1
+38567,UPI,Hyderabad,0
+23428,UPI,Delhi,0
+91512,Bank Transfer,Mumbai,1
+86931,Card,Hyderabad,0
+4087,Bank Transfer,Mumbai,0
+58971,UPI,Delhi,0
+22499,Bank Transfer,Delhi,0
+46314,Bank Transfer,Hyderabad,0
+99622,UPI,Hyderabad,1
+86516,Bank Transfer,Unknown,1
+70371,Bank Transfer,Mumbai,0
+44164,Card,Hyderabad,0
+70191,Card,Unknown,0
+40918,UPI,Mumbai,0
+45625,UPI,Hyderabad,0
+19930,UPI,Unknown,0
+17529,Card,Unknown,0
+6993,UPI,Mumbai,0
+80009,UPI,Unknown,1
+47433,UPI,Mumbai,0
+3536,Card,Mumbai,0
+74390,Bank Transfer,Mumbai,0
+76313,UPI,Delhi,0
+5995,Bank Transfer,Unknown,1
+19838,UPI,Mumbai,0
+30846,Bank Transfer,Hyderabad,0
+49477,Card,Delhi,0
+48504,Card,Delhi,0
+54145,UPI,Unknown,0
+97988,Bank Transfer,Mumbai,1
+39890,Card,Unknown,0
+5700,UPI,Delhi,0
+94760,UPI,Mumbai,1
+93279,Card,Hyderabad,1
+40864,Card,Mumbai,0
+74643,UPI,Delhi,0
+45814,Bank Transfer,Hyderabad,0
+56935,Bank Transfer,Mumbai,0
+73844,Bank Transfer,Hyderabad,0
+56591,UPI,Hyderabad,0
+18689,Card,Delhi,0
+43584,UPI,Hyderabad,0
+83089,Card,Unknown,1
+36312,Bank Transfer,Delhi,0
+43625,Bank Transfer,Unknown,1
+47302,Card,Hyderabad,0
+32735,Card,Unknown,0
+63308,UPI,Mumbai,0
+33928,Bank Transfer,Hyderabad,0
+18811,UPI,Mumbai,0
+3520,UPI,Unknown,0
+96852,UPI,Mumbai,1
+401,Bank Transfer,Hyderabad,0
+45336,UPI,Mumbai,0
+66335,UPI,Unknown,0
+54340,UPI,Unknown,0
+65826,UPI,Unknown,0
+10592,UPI,Hyderabad,0
+6202,UPI,Unknown,0
+50436,Bank Transfer,Hyderabad,0
+85414,UPI,Mumbai,0
+26741,Card,Unknown,0
+34684,UPI,Mumbai,0
+32845,UPI,Delhi,0
+23193,Bank Transfer,Mumbai,0
+66205,Bank Transfer,Delhi,0
+51985,Card,Mumbai,0
+36731,Card,Hyderabad,0
+73091,Bank Transfer,Mumbai,0
+4114,Bank Transfer,Hyderabad,0
+11193,UPI,Hyderabad,0
+18170,Bank Transfer,Unknown,1
+35877,Card,Hyderabad,0
+57058,UPI,Delhi,0
+82174,Card,Unknown,1
+10829,UPI,Unknown,0
+99813,Bank Transfer,Mumbai,1
+45117,Card,Hyderabad,0
+66420,UPI,Hyderabad,0
+27851,UPI,Delhi,0
+78169,Bank Transfer,Mumbai,0
+54848,Bank Transfer,Mumbai,0
+5901,Bank Transfer,Unknown,1
+19290,Card,Unknown,0
+49789,UPI,Unknown,0
+51093,Bank Transfer,Delhi,0
+29692,Card,Delhi,0
+10747,Card,Unknown,0
+8816,Card,Mumbai,0
+88991,Bank Transfer,Delhi,0
+87645,Bank Transfer,Mumbai,0
+90012,UPI,Mumbai,1
+70416,UPI,Hyderabad,0
+2468,Bank Transfer,Unknown,1
+77675,Card,Hyderabad,0
+6755,Card,Unknown,0
+70131,Card,Unknown,0
+76529,UPI,Mumbai,0
+91183,Card,Unknown,1
+88022,UPI,Mumbai,0
+55866,UPI,Mumbai,0
+13503,Card,Unknown,0
+32197,Card,Mumbai,0
+78757,Bank Transfer,Mumbai,0
+11066,Bank Transfer,Mumbai,0
+99257,Card,Delhi,1
+93948,UPI,Mumbai,1
+53021,UPI,Delhi,0
+49826,UPI,Delhi,0
+50400,UPI,Mumbai,0
+22777,UPI,Mumbai,0
+55709,Bank Transfer,Delhi,0
+96925,Card,Delhi,1
+56761,Bank Transfer,Mumbai,0
+31124,UPI,Mumbai,0
+70413,UPI,Unknown,0
+53106,UPI,Delhi,0
+95385,UPI,Delhi,1
+15438,Card,Unknown,0
+68127,UPI,Delhi,0
+92872,Card,Hyderabad,1
+80235,UPI,Delhi,0
+19608,Card,Unknown,0
+3151,Bank Transfer,Hyderabad,0
+48847,UPI,Mumbai,0
+87242,Card,Unknown,1
+87335,Bank Transfer,Unknown,1
+54121,UPI,Mumbai,0
+66512,UPI,Unknown,0
+58435,UPI,Delhi,0
+56279,Card,Mumbai,0
+32193,Card,Unknown,0
+69778,Bank Transfer,Mumbai,0
+80838,Card,Mumbai,0
+39834,Card,Mumbai,0
+72715,UPI,Hyderabad,0
+73623,UPI,Unknown,0
+94576,UPI,Hyderabad,1
+17119,UPI,Unknown,0
+83713,UPI,Delhi,0
+91894,UPI,Delhi,1
+86772,UPI,Delhi,0
+73947,Bank Transfer,Unknown,1
+82850,Bank Transfer,Mumbai,0
+79734,Bank Transfer,Mumbai,0
+28351,Bank Transfer,Hyderabad,0
+26045,UPI,Hyderabad,0
+90952,Bank Transfer,Delhi,1
+32317,UPI,Hyderabad,0
+8408,Bank Transfer,Unknown,1
+6049,Card,Unknown,0
+52090,Bank Transfer,Hyderabad,0
+1250,Bank Transfer,Hyderabad,0
+89580,UPI,Hyderabad,0
+74840,Bank Transfer,Hyderabad,0
+66717,Card,Delhi,0
+94941,UPI,Delhi,1
+16996,UPI,Hyderabad,0
+46275,Bank Transfer,Unknown,1
+7905,UPI,Delhi,0
+5337,UPI,Unknown,0
+20156,UPI,Mumbai,0
+45643,UPI,Unknown,0
+56656,UPI,Hyderabad,0
+3443,UPI,Mumbai,0
+13600,Card,Delhi,0
+53322,Bank Transfer,Delhi,0
+29475,Card,Mumbai,0
+9762,UPI,Unknown,0
+17064,UPI,Delhi,0
+59738,Bank Transfer,Hyderabad,0
+73766,Card,Mumbai,0
+85167,Bank Transfer,Hyderabad,0
+67315,Card,Mumbai,0
+69142,UPI,Delhi,0
+13384,Bank Transfer,Unknown,1
+72889,Bank Transfer,Mumbai,0
+84764,UPI,Mumbai,0
+93568,Bank Transfer,Hyderabad,1
+61489,Card,Delhi,0
+9535,Card,Hyderabad,0
+54440,Card,Delhi,0
+44178,Card,Hyderabad,0
+78932,UPI,Mumbai,0
+51393,Bank Transfer,Hyderabad,0
+96081,Card,Unknown,1
+78881,UPI,Delhi,0
+60503,Bank Transfer,Delhi,0
+29224,Bank Transfer,Mumbai,0
+95535,UPI,Delhi,1
+44019,UPI,Unknown,0
+35347,Card,Hyderabad,0
+94858,Bank Transfer,Mumbai,1
+91847,Bank Transfer,Unknown,1
+62852,UPI,Delhi,0
+56673,Bank Transfer,Delhi,0
+59201,Card,Unknown,0
+26746,Bank Transfer,Hyderabad,0
+23149,UPI,Hyderabad,0
+79705,UPI,Mumbai,0
+98216,Card,Delhi,1
+97479,Card,Unknown,1
+68485,Bank Transfer,Hyderabad,0
+40258,Bank Transfer,Mumbai,0
+65517,UPI,Delhi,0
+23389,Card,Delhi,0
+9923,Card,Mumbai,0
+60260,Card,Mumbai,0
+42075,Bank Transfer,Hyderabad,0
+9640,Card,Unknown,0
+16464,UPI,Delhi,0
+4711,UPI,Unknown,0
+27763,Bank Transfer,Delhi,0
+52091,Bank Transfer,Delhi,0
+57779,Card,Unknown,0
+31077,Bank Transfer,Mumbai,0
+94804,UPI,Hyderabad,1
+49215,Card,Delhi,0
+91107,UPI,Mumbai,1
+88323,Card,Delhi,0
+60990,Bank Transfer,Hyderabad,0
+66487,Card,Delhi,0
+18171,Card,Hyderabad,0
+59375,UPI,Hyderabad,0
+72469,UPI,Delhi,0
+12038,Card,Delhi,0
+35295,Bank Transfer,Hyderabad,0
+91780,Bank Transfer,Mumbai,1
+4100,UPI,Unknown,0
+70688,Bank Transfer,Hyderabad,0
+93710,UPI,Delhi,1
+97956,Bank Transfer,Delhi,1
+38404,Card,Mumbai,0
+69549,UPI,Unknown,0
+83086,UPI,Hyderabad,0
+89743,Card,Hyderabad,0
+20864,UPI,Unknown,0
+86127,Bank Transfer,Hyderabad,0
+38594,Bank Transfer,Unknown,1
+3473,UPI,Delhi,0
+12261,Bank Transfer,Unknown,1
+97632,UPI,Hyderabad,1
+92758,Card,Unknown,1
+27450,UPI,Mumbai,0
+93108,Card,Delhi,1
+94397,Bank Transfer,Delhi,1
+25451,Card,Unknown,0
+88768,Bank Transfer,Hyderabad,0
+15405,UPI,Mumbai,0
+75453,Bank Transfer,Delhi,0
+76897,UPI,Delhi,0
+66053,UPI,Hyderabad,0
+57558,Card,Hyderabad,0
+20458,Card,Mumbai,0
+3367,Card,Unknown,0
+82845,Card,Hyderabad,0
+89688,Bank Transfer,Unknown,1
+38613,Bank Transfer,Mumbai,0
+26192,Bank Transfer,Unknown,1
+11438,UPI,Delhi,0
+512,Bank Transfer,Unknown,1
+7643,Bank Transfer,Mumbai,0
+33596,Bank Transfer,Mumbai,0
+60792,Card,Mumbai,0
+89184,Bank Transfer,Unknown,1
+93020,UPI,Delhi,1
+44525,Card,Hyderabad,0
+38856,UPI,Delhi,0
+18988,Bank Transfer,Unknown,1
+35835,Card,Unknown,0
+47395,UPI,Hyderabad,0
+83142,Bank Transfer,Unknown,1
+86099,UPI,Mumbai,0
+18055,UPI,Mumbai,0
+37941,UPI,Mumbai,0
+70740,Bank Transfer,Mumbai,0
+65610,Bank Transfer,Mumbai,0
+35011,UPI,Unknown,0
+59131,Card,Hyderabad,0
+88826,Card,Hyderabad,0
+7457,Bank Transfer,Mumbai,0
+32579,Bank Transfer,Unknown,1
+61576,Bank Transfer,Delhi,0
+44911,Bank Transfer,Delhi,0
+36308,Bank Transfer,Unknown,1
+20250,Card,Mumbai,0
+71280,Bank Transfer,Hyderabad,0
+43386,UPI,Unknown,0
+68550,UPI,Delhi,0
+21452,Card,Delhi,0
+55169,UPI,Delhi,0
+14497,Card,Mumbai,0
+41655,Card,Delhi,0
+47059,UPI,Unknown,0
+828,Bank Transfer,Unknown,1
+50617,UPI,Delhi,0
+66334,UPI,Unknown,0
+40054,Card,Delhi,0
+47380,UPI,Delhi,0
+79559,Card,Hyderabad,0
+16879,Bank Transfer,Mumbai,0
+64032,Bank Transfer,Mumbai,0
+73036,Bank Transfer,Hyderabad,0
+24566,UPI,Hyderabad,0
+37039,Card,Mumbai,0
+69996,Bank Transfer,Delhi,0
+35370,Card,Delhi,0
+59263,Card,Mumbai,0
+82737,Bank Transfer,Delhi,0
+52034,Bank Transfer,Hyderabad,0
+64995,Card,Delhi,0
+32407,Bank Transfer,Delhi,0
+54198,Card,Unknown,0
+61021,Card,Unknown,0
+5586,Bank Transfer,Unknown,1
+8435,UPI,Delhi,0
+87000,Bank Transfer,Mumbai,0
+89212,UPI,Hyderabad,0
+97303,Card,Delhi,1
+11230,Card,Mumbai,0
+87608,UPI,Delhi,0
+60666,Card,Hyderabad,0
+66803,UPI,Delhi,0
+27292,UPI,Hyderabad,0
+1162,Card,Delhi,0
+84176,UPI,Hyderabad,0
+89880,Bank Transfer,Delhi,0
+21645,Bank Transfer,Hyderabad,0
+21789,Card,Unknown,0
+11274,Card,Delhi,0
+88561,UPI,Delhi,0
+9448,UPI,Mumbai,0
+23814,UPI,Mumbai,0
+38202,UPI,Hyderabad,0
+74560,Bank Transfer,Delhi,0
+90030,Bank Transfer,Hyderabad,1
+6901,Card,Unknown,0
+72367,UPI,Mumbai,0
+48236,UPI,Hyderabad,0
+23725,Card,Hyderabad,0
+82973,UPI,Mumbai,0
+72692,UPI,Delhi,0
+77152,UPI,Hyderabad,0
+44361,UPI,Mumbai,0
+1642,UPI,Delhi,0
+21777,Card,Unknown,0
+46832,UPI,Mumbai,0
+50443,Card,Hyderabad,0
+39181,UPI,Unknown,0
+62956,Bank Transfer,Delhi,0
+93205,Bank Transfer,Delhi,1
+88958,Bank Transfer,Mumbai,0
+19165,Bank Transfer,Mumbai,0
+83560,Card,Mumbai,0
+88192,Card,Delhi,0
+54793,UPI,Unknown,0
+27062,Bank Transfer,Delhi,0
+28395,Card,Hyderabad,0
+13907,UPI,Delhi,0
+42448,UPI,Hyderabad,0
+26532,Card,Unknown,0
+83385,Bank Transfer,Mumbai,0
+91892,UPI,Mumbai,1
+57954,Bank Transfer,Delhi,0
+40362,Bank Transfer,Mumbai,0
+37180,Bank Transfer,Unknown,1
+1424,UPI,Mumbai,0
+91367,Bank Transfer,Delhi,1
+36009,UPI,Unknown,0
+89439,Bank Transfer,Hyderabad,0
+19970,UPI,Delhi,0
+34678,Bank Transfer,Hyderabad,0
+72224,Card,Unknown,0
+26890,Bank Transfer,Delhi,0
+25389,Bank Transfer,Delhi,0
+55229,UPI,Unknown,0
+93814,UPI,Mumbai,1
+94346,Bank Transfer,Delhi,1
+15585,Card,Delhi,0
+44582,Card,Hyderabad,0
+86288,UPI,Mumbai,0
+4848,Card,Hyderabad,0
+86869,Bank Transfer,Hyderabad,0
+9535,UPI,Mumbai,0
+3809,Bank Transfer,Mumbai,0
+30455,UPI,Unknown,0
+55871,UPI,Mumbai,0
+57899,UPI,Delhi,0
+13216,UPI,Mumbai,0
+25570,Card,Unknown,0
+42444,Bank Transfer,Unknown,1
+43018,Bank Transfer,Unknown,1
+52324,Bank Transfer,Mumbai,0
+39398,UPI,Mumbai,0
+80319,Card,Hyderabad,0
+61729,Bank Transfer,Hyderabad,0
+66140,Card,Delhi,0
+99618,UPI,Hyderabad,1
+99935,Bank Transfer,Delhi,1
+28116,Card,Unknown,0
+24060,UPI,Hyderabad,0
+33691,Card,Mumbai,0
+82948,Bank Transfer,Hyderabad,0
+67741,Bank Transfer,Delhi,0
+36495,UPI,Hyderabad,0
+22800,UPI,Unknown,0
+34720,UPI,Mumbai,0
+20659,Card,Delhi,0
+93145,Card,Mumbai,1
+93496,Card,Mumbai,1
+61742,UPI,Delhi,0
+76639,Bank Transfer,Mumbai,0
+21832,Bank Transfer,Mumbai,0
+91462,Card,Hyderabad,1
+30454,Card,Mumbai,0
+13943,Bank Transfer,Mumbai,0
+71826,Bank Transfer,Mumbai,0
+17740,Card,Mumbai,0
+52628,Card,Delhi,0
+38513,Bank Transfer,Unknown,1
+52738,UPI,Hyderabad,0
+52836,Card,Mumbai,0
+68966,Bank Transfer,Mumbai,0
+19187,Bank Transfer,Delhi,0
+41530,Bank Transfer,Unknown,1
+24604,Bank Transfer,Mumbai,0
+7214,UPI,Delhi,0
+78959,Bank Transfer,Hyderabad,0
+99757,Card,Hyderabad,1
+11075,UPI,Mumbai,0
+11123,Bank Transfer,Mumbai,0
+21547,UPI,Unknown,0
+90569,Card,Unknown,1
+24059,Bank Transfer,Mumbai,0
+66303,Card,Delhi,0
+29803,Bank Transfer,Unknown,1
+9437,Bank Transfer,Mumbai,0
+46527,Bank Transfer,Unknown,1
+61629,Bank Transfer,Mumbai,0
+84765,Bank Transfer,Hyderabad,0
+32021,UPI,Mumbai,0
+33407,Bank Transfer,Hyderabad,0
+27455,Bank Transfer,Unknown,1
+4935,UPI,Mumbai,0
+20259,UPI,Unknown,0
+47705,UPI,Hyderabad,0
+38188,UPI,Mumbai,0
+78852,UPI,Unknown,1
+55384,UPI,Hyderabad,0
+57143,Bank Transfer,Unknown,1
+35647,Bank Transfer,Delhi,0
+97107,Card,Hyderabad,1
+82944,Bank Transfer,Hyderabad,0
+27632,Bank Transfer,Hyderabad,0
+34449,UPI,Mumbai,0
+45545,UPI,Mumbai,0
+5813,Bank Transfer,Mumbai,0
+56278,Card,Delhi,0
+49507,UPI,Delhi,0
+70440,Bank Transfer,Hyderabad,0
+51090,Bank Transfer,Delhi,0
+75772,Card,Unknown,1
+65645,Card,Hyderabad,0
+84891,UPI,Hyderabad,0
+58241,Card,Unknown,0
+23893,Bank Transfer,Hyderabad,0
+56670,Bank Transfer,Delhi,0
+95184,Card,Mumbai,1
+37992,Card,Unknown,0
+1115,Card,Delhi,0
+61913,Card,Unknown,0
+27812,UPI,Unknown,0
+8515,Card,Hyderabad,0
+62392,UPI,Hyderabad,0
+23933,Bank Transfer,Delhi,0
+4258,Card,Unknown,0
+62780,UPI,Hyderabad,0
+20409,Card,Hyderabad,0
+7070,Bank Transfer,Unknown,1
+72574,Bank Transfer,Delhi,0
+86804,Bank Transfer,Delhi,0
+46640,Card,Unknown,0
+20484,Card,Delhi,0
+18117,UPI,Hyderabad,0
+75980,Bank Transfer,Unknown,1
+8802,Card,Hyderabad,0
+484,Bank Transfer,Mumbai,0
+504,Bank Transfer,Mumbai,0
+41043,UPI,Delhi,0
+48026,UPI,Mumbai,0
+29289,UPI,Hyderabad,0
+12863,UPI,Mumbai,0
+18484,Bank Transfer,Hyderabad,0
+60200,UPI,Delhi,0
+98242,UPI,Delhi,1
+9960,UPI,Hyderabad,0
+80742,UPI,Mumbai,0
+50712,Bank Transfer,Delhi,0
+23674,UPI,Unknown,0
+23624,Bank Transfer,Delhi,0
+69272,Card,Mumbai,0
+11016,Bank Transfer,Unknown,1
+4909,Bank Transfer,Mumbai,0
+32301,UPI,Hyderabad,0
+53430,Card,Unknown,0
+13556,Card,Mumbai,0
+56497,Card,Unknown,0
+38865,Card,Mumbai,0
+34916,Bank Transfer,Unknown,1
+45206,Card,Mumbai,0
+54032,Bank Transfer,Hyderabad,0
+17200,Bank Transfer,Unknown,1
+57191,Bank Transfer,Unknown,1
+22049,Card,Unknown,0
+70180,UPI,Unknown,0
+37844,UPI,Hyderabad,0
+45643,Card,Unknown,0
+92293,UPI,Delhi,1
+36287,UPI,Hyderabad,0
+7339,Bank Transfer,Delhi,0
+14589,Bank Transfer,Unknown,1
+58117,Card,Mumbai,0
+61977,Card,Delhi,0
+43225,UPI,Unknown,0
+50022,Bank Transfer,Delhi,0
+94174,Card,Unknown,1
+32149,Card,Unknown,0
+37231,Card,Unknown,0
+43044,Card,Mumbai,0
+74063,Card,Delhi,0
+24385,Card,Hyderabad,0
+37726,UPI,Hyderabad,0
+42908,Bank Transfer,Hyderabad,0
+88564,Bank Transfer,Hyderabad,0
+53971,Card,Unknown,0
+19298,Bank Transfer,Delhi,0
+19858,Bank Transfer,Delhi,0
+15354,Bank Transfer,Mumbai,0
+44338,Card,Delhi,0
+1352,Card,Delhi,0
+39864,Bank Transfer,Delhi,0
+77809,Bank Transfer,Mumbai,0
+37541,Card,Hyderabad,0
+92334,UPI,Delhi,1
+53782,Bank Transfer,Mumbai,0
+59594,UPI,Mumbai,0
+81417,Bank Transfer,Unknown,1
+65315,UPI,Mumbai,0
+78687,UPI,Hyderabad,0
+7049,UPI,Delhi,0
+55493,Card,Mumbai,0
+73653,UPI,Hyderabad,0
+7041,UPI,Mumbai,0
+26034,UPI,Mumbai,0
+23486,Bank Transfer,Mumbai,0
+61986,UPI,Mumbai,0
+75845,Bank Transfer,Mumbai,0
+83351,UPI,Hyderabad,0
+94556,UPI,Delhi,1
+53513,Card,Delhi,0
+56900,Bank Transfer,Delhi,0
+97339,UPI,Delhi,1
+42418,Bank Transfer,Hyderabad,0
+70273,Bank Transfer,Unknown,1
+70490,Card,Unknown,0
+52429,Card,Hyderabad,0
+43188,Card,Hyderabad,0
+39911,Card,Mumbai,0
+55579,Card,Mumbai,0
+85492,Card,Mumbai,0
+87469,Card,Delhi,0
+20063,Card,Mumbai,0
+55223,UPI,Unknown,0
+92805,Bank Transfer,Delhi,1
+73577,Card,Mumbai,0
+14488,Card,Delhi,0
+5669,Bank Transfer,Unknown,1
+69936,UPI,Mumbai,0
+36686,Bank Transfer,Unknown,1
+12115,Bank Transfer,Unknown,1
+45102,Card,Unknown,0
+6354,Bank Transfer,Mumbai,0
+17244,Bank Transfer,Hyderabad,0
+24314,Card,Mumbai,0
+80819,Card,Unknown,1
+71874,Card,Mumbai,0
+6190,Card,Unknown,0
+11737,Bank Transfer,Hyderabad,0
+22515,Bank Transfer,Delhi,0
+24171,UPI,Hyderabad,0
+58343,UPI,Hyderabad,0
+41340,Bank Transfer,Delhi,0
+83907,UPI,Mumbai,0
+33534,Bank Transfer,Delhi,0
+69824,UPI,Mumbai,0
+75797,Card,Mumbai,0
+28832,UPI,Unknown,0
+11414,Card,Unknown,0
+24054,Card,Delhi,0
+57208,Card,Hyderabad,0
+87144,Card,Delhi,0
+87605,UPI,Mumbai,0
+36768,Bank Transfer,Unknown,1
+23161,Card,Delhi,0
+79352,UPI,Delhi,0
+39849,Card,Unknown,0
+17007,UPI,Unknown,0
+18877,UPI,Unknown,0
+93329,UPI,Mumbai,1
+51845,Bank Transfer,Unknown,1
+91965,UPI,Hyderabad,1
+81918,UPI,Delhi,0
+23724,Bank Transfer,Unknown,1
+23421,Bank Transfer,Unknown,1
+10588,UPI,Mumbai,0
+22674,Bank Transfer,Mumbai,0
+5340,Card,Delhi,0
+43321,Card,Hyderabad,0
+10578,Bank Transfer,Delhi,0
+55745,Bank Transfer,Unknown,1
+19362,UPI,Hyderabad,0
+52896,Bank Transfer,Hyderabad,0
+4532,UPI,Hyderabad,0
+95357,Card,Hyderabad,1
+64391,Bank Transfer,Delhi,0
+79204,UPI,Mumbai,0
+59499,UPI,Mumbai,0
+79814,Card,Unknown,1
+50528,Bank Transfer,Mumbai,0
+87831,Card,Mumbai,0
+402,UPI,Mumbai,0
+82658,UPI,Mumbai,0
+155,Bank Transfer,Unknown,1
+8817,UPI,Delhi,0
+28799,Bank Transfer,Hyderabad,0
+73786,Card,Mumbai,0
+67761,Bank Transfer,Delhi,0
+44347,Bank Transfer,Mumbai,0
+16848,UPI,Mumbai,0
+4721,UPI,Hyderabad,0
+15134,Bank Transfer,Hyderabad,0
+5226,UPI,Hyderabad,0
+5222,UPI,Mumbai,0
+18130,UPI,Mumbai,0
+82938,Bank Transfer,Mumbai,0
+84817,UPI,Hyderabad,0
+55758,Bank Transfer,Unknown,1
+38738,UPI,Delhi,0
+67167,Card,Unknown,0
+88969,UPI,Mumbai,0
+34774,UPI,Mumbai,0
+35954,Bank Transfer,Unknown,1
+46371,Bank Transfer,Mumbai,0
+73788,UPI,Delhi,0
+38618,Card,Mumbai,0
+10367,UPI,Delhi,0
+90925,UPI,Unknown,1
+1162,Card,Unknown,0
+50548,Bank Transfer,Mumbai,0
+95562,UPI,Delhi,1
+6329,Bank Transfer,Mumbai,0
+56893,Bank Transfer,Hyderabad,0
+48015,Card,Hyderabad,0
+4732,Card,Hyderabad,0
+3696,Bank Transfer,Hyderabad,0
+6268,UPI,Mumbai,0
+7661,Bank Transfer,Hyderabad,0
+73894,UPI,Delhi,0
+82252,UPI,Unknown,1
+26834,Card,Unknown,0
+6471,UPI,Hyderabad,0
+26169,UPI,Hyderabad,0
+80005,Bank Transfer,Hyderabad,0
+13010,Card,Mumbai,0
+73579,UPI,Unknown,0
+77835,UPI,Hyderabad,0
+81364,Card,Delhi,0
+23375,Bank Transfer,Hyderabad,0
+72374,Card,Unknown,0
+81549,Card,Hyderabad,0
+60104,UPI,Unknown,0
+63081,UPI,Hyderabad,0
+84759,Bank Transfer,Delhi,0
+54653,UPI,Hyderabad,0
+48547,UPI,Delhi,0
+34629,Card,Delhi,0
+75803,UPI,Hyderabad,0
+76190,Bank Transfer,Delhi,0
+17360,Card,Mumbai,0
+3912,Bank Transfer,Hyderabad,0
+28124,Card,Hyderabad,0
+58756,UPI,Delhi,0
+27385,Card,Delhi,0
+92536,Card,Hyderabad,1
+1705,UPI,Mumbai,0
+71258,UPI,Delhi,0
+72403,Bank Transfer,Delhi,0
+27239,Bank Transfer,Unknown,1
+77249,UPI,Mumbai,0
+56238,UPI,Mumbai,0
+76225,UPI,Hyderabad,0
+14018,Card,Mumbai,0
+85755,Card,Hyderabad,0
+27546,Card,Unknown,0
+13146,UPI,Mumbai,0
+24918,Bank Transfer,Delhi,0
+4424,UPI,Unknown,0
+76423,Card,Hyderabad,0
+9211,Card,Unknown,0
+38210,UPI,Hyderabad,0
+16489,UPI,Unknown,0
+41527,Card,Hyderabad,0
+79679,Card,Mumbai,0
+28846,Card,Delhi,0
+87986,UPI,Hyderabad,0
+217,Card,Unknown,0
+84571,Card,Hyderabad,0
+13334,Bank Transfer,Hyderabad,0
+53541,UPI,Hyderabad,0
+946,Bank Transfer,Unknown,1
+11054,Bank Transfer,Delhi,0
+79339,Card,Mumbai,0
+46614,UPI,Delhi,0
+88336,Card,Hyderabad,0
+97679,UPI,Unknown,1
+6569,Bank Transfer,Delhi,0
+30205,UPI,Hyderabad,0
+42201,Card,Mumbai,0
+64423,Card,Mumbai,0
+92022,Card,Mumbai,1
+58167,UPI,Hyderabad,0
+49476,Bank Transfer,Unknown,1
+45687,Bank Transfer,Delhi,0
+37076,UPI,Mumbai,0
+67684,Card,Hyderabad,0
+78577,Bank Transfer,Hyderabad,0
+42633,Card,Delhi,0
+1928,UPI,Mumbai,0
+2017,Card,Hyderabad,0
+20718,Bank Transfer,Delhi,0
+32354,Bank Transfer,Unknown,1
+47462,Card,Unknown,0
+20228,UPI,Unknown,0
+59483,Card,Mumbai,0
+65645,UPI,Delhi,0
+82280,Card,Delhi,0
+88058,Bank Transfer,Hyderabad,0
+9965,UPI,Hyderabad,0
+2319,UPI,Hyderabad,0
+39909,UPI,Delhi,0
+5387,Bank Transfer,Hyderabad,0
+34487,Card,Delhi,0
+8612,Bank Transfer,Delhi,0
+1442,UPI,Unknown,0
+63176,Card,Hyderabad,0
+19316,Bank Transfer,Unknown,1
+93170,UPI,Mumbai,1
+79867,UPI,Mumbai,0
+97929,Bank Transfer,Mumbai,1
+26714,Bank Transfer,Delhi,0
+36358,Bank Transfer,Delhi,0
+93889,UPI,Delhi,1
+42178,Bank Transfer,Hyderabad,0
+83624,UPI,Unknown,1
+96673,Bank Transfer,Delhi,1
+12319,UPI,Unknown,0
+335,UPI,Unknown,0
+43029,Card,Unknown,0
+67544,Bank Transfer,Hyderabad,0
+8667,Bank Transfer,Hyderabad,0
+70892,UPI,Mumbai,0
+65541,UPI,Mumbai,0
+84655,UPI,Unknown,1
+73798,Card,Mumbai,0
+5515,Card,Unknown,0
+36259,UPI,Hyderabad,0
+44025,Bank Transfer,Hyderabad,0
+6051,Bank Transfer,Hyderabad,0
+87488,Card,Delhi,0
+8107,Card,Unknown,0
+41932,UPI,Hyderabad,0
+58696,Bank Transfer,Unknown,1
+30623,UPI,Mumbai,0
+88961,Card,Mumbai,0
+86840,Bank Transfer,Hyderabad,0
+15624,Bank Transfer,Unknown,1
+19382,Card,Hyderabad,0
+24030,UPI,Mumbai,0
+177,UPI,Hyderabad,0
+20711,Bank Transfer,Unknown,1
+17084,Card,Mumbai,0
+14160,Bank Transfer,Delhi,0
+83085,Card,Mumbai,0
+84156,UPI,Delhi,0
+43403,Card,Hyderabad,0
+59307,UPI,Hyderabad,0
+75146,Card,Unknown,1
+29387,Bank Transfer,Delhi,0
+93809,UPI,Hyderabad,1
+39811,Bank Transfer,Delhi,0
+12054,Bank Transfer,Hyderabad,0
+73440,UPI,Mumbai,0
+72201,UPI,Hyderabad,0
+71620,Bank Transfer,Unknown,1
+87162,Bank Transfer,Mumbai,0
+18674,Bank Transfer,Unknown,1
+9284,Bank Transfer,Mumbai,0
+19196,UPI,Delhi,0
+67828,UPI,Unknown,0
+34116,Bank Transfer,Hyderabad,0
+11346,Card,Delhi,0
+45658,Card,Hyderabad,0
+18481,UPI,Mumbai,0
+36555,Bank Transfer,Mumbai,0
+92363,Bank Transfer,Hyderabad,1
+4118,UPI,Hyderabad,0
+11402,Card,Delhi,0
+67606,Card,Hyderabad,0
+41257,Card,Unknown,0
+55017,UPI,Unknown,0
+92838,Card,Hyderabad,1
+96746,UPI,Unknown,1
+83222,UPI,Hyderabad,0
+24619,Bank Transfer,Delhi,0
+96909,Card,Unknown,1
+87587,UPI,Unknown,1
+56919,Card,Hyderabad,0
+81010,Card,Unknown,1
+71424,Bank Transfer,Mumbai,0
+5508,Card,Delhi,0
+59479,Bank Transfer,Delhi,0
+25153,UPI,Unknown,0
+9546,Card,Unknown,0
+1022,UPI,Mumbai,0
+98823,Card,Mumbai,1
+51456,UPI,Unknown,0
+10889,Card,Unknown,0
+97820,Card,Mumbai,1
+66756,Card,Hyderabad,0
+44128,Card,Mumbai,0
+64584,Card,Hyderabad,0
+32254,Card,Delhi,0
+82970,Card,Delhi,0
+2436,Card,Mumbai,0
+67879,Card,Hyderabad,0
+19129,UPI,Mumbai,0
+59301,Bank Transfer,Mumbai,0
+32365,Card,Hyderabad,0
+43972,Bank Transfer,Mumbai,0
+46297,Card,Delhi,0
+55280,Card,Unknown,0
+23810,UPI,Unknown,0
+29586,UPI,Mumbai,0
+72007,Bank Transfer,Hyderabad,0
+71995,UPI,Hyderabad,0
+64535,UPI,Delhi,0
+40731,Bank Transfer,Hyderabad,0
+20203,UPI,Hyderabad,0
+64872,Card,Delhi,0
+14482,Bank Transfer,Mumbai,0
+84391,Bank Transfer,Unknown,1
+3856,Card,Delhi,0
+20709,UPI,Mumbai,0
+16578,Bank Transfer,Delhi,0
+39766,Bank Transfer,Mumbai,0
+75783,Card,Delhi,0
+99197,Card,Mumbai,1
+71415,UPI,Delhi,0
+77934,Bank Transfer,Mumbai,0
+14253,UPI,Delhi,0
+76425,UPI,Unknown,1
+13099,Card,Unknown,0
+55418,Bank Transfer,Hyderabad,0
+914,Bank Transfer,Mumbai,0
+76177,Bank Transfer,Delhi,0
+90574,Card,Mumbai,1
+2543,Card,Unknown,0
+76093,Card,Mumbai,0
+76016,Card,Delhi,0
+73419,Card,Mumbai,0
+17468,Bank Transfer,Delhi,0
+15428,UPI,Unknown,0
+57042,Bank Transfer,Unknown,1
+91851,UPI,Unknown,1
+99231,Card,Hyderabad,1
+27406,UPI,Unknown,0
+85551,Bank Transfer,Mumbai,0
+40015,Bank Transfer,Hyderabad,0
+37319,UPI,Unknown,0
+80979,Card,Mumbai,0
+64744,Card,Mumbai,0
+60379,Bank Transfer,Mumbai,0
+53128,UPI,Delhi,0
+226,Card,Hyderabad,0
+52429,Card,Mumbai,0
+27732,Bank Transfer,Delhi,0
+65410,Card,Unknown,0
+55276,UPI,Mumbai,0
+86166,Bank Transfer,Delhi,0
+44427,Bank Transfer,Mumbai,0
+69004,UPI,Hyderabad,0
+3897,Bank Transfer,Hyderabad,0
+47982,Card,Unknown,0
+13818,Card,Mumbai,0
+34660,UPI,Delhi,0
+76689,Card,Unknown,1
+22216,UPI,Mumbai,0
+36344,UPI,Unknown,0
+1745,Card,Delhi,0
+47623,UPI,Unknown,0
+19356,Card,Unknown,0
+53273,Bank Transfer,Unknown,1
+37530,Bank Transfer,Mumbai,0
+39382,UPI,Delhi,0
+63474,Card,Hyderabad,0
+68344,Card,Mumbai,0
+11794,Bank Transfer,Hyderabad,0
+56364,Bank Transfer,Hyderabad,0
+75160,Card,Mumbai,0
+97516,UPI,Mumbai,1
+57645,Bank Transfer,Delhi,0
+39324,UPI,Delhi,0
+98045,UPI,Unknown,1
+13324,Bank Transfer,Hyderabad,0
+40838,UPI,Delhi,0
+25250,UPI,Unknown,0
+63831,Card,Delhi,0
+49788,UPI,Mumbai,0
+73609,Card,Delhi,0
+8677,Bank Transfer,Hyderabad,0
+8170,Bank Transfer,Delhi,0
+8766,Card,Hyderabad,0
+57861,Bank Transfer,Mumbai,0
+36468,UPI,Hyderabad,0
+6883,UPI,Delhi,0
+42014,UPI,Unknown,0
+70607,Bank Transfer,Mumbai,0
+79126,UPI,Delhi,0
+67626,Bank Transfer,Mumbai,0
+70935,UPI,Mumbai,0
+45865,Card,Delhi,0
+20056,Bank Transfer,Delhi,0
+87995,Bank Transfer,Unknown,1
+46340,UPI,Mumbai,0
+37248,Bank Transfer,Mumbai,0
+94370,Bank Transfer,Delhi,1
+4857,Card,Hyderabad,0
+19197,Card,Delhi,0
+10495,UPI,Mumbai,0
+16341,Card,Delhi,0
+27796,UPI,Unknown,0
+70580,UPI,Hyderabad,0
+46263,UPI,Delhi,0
+19916,Bank Transfer,Unknown,1
+49940,Card,Mumbai,0
+52953,UPI,Delhi,0
+25017,Card,Mumbai,0
+96831,UPI,Unknown,1
+21666,Card,Mumbai,0
+75552,Card,Unknown,1
+62923,UPI,Unknown,0
+20906,Bank Transfer,Unknown,1
+75620,Card,Delhi,0
+1859,Bank Transfer,Mumbai,0
+42049,Bank Transfer,Mumbai,0
+92474,UPI,Hyderabad,1
+2582,UPI,Hyderabad,0
+24542,UPI,Hyderabad,0
+33819,Card,Hyderabad,0
+58166,UPI,Mumbai,0
+93601,UPI,Unknown,1
+2179,Card,Unknown,0
+2817,Card,Delhi,0
+59776,UPI,Unknown,0
+28052,UPI,Mumbai,0
+86544,UPI,Mumbai,0
+42560,UPI,Mumbai,0
+90497,Bank Transfer,Delhi,1
+72947,Bank Transfer,Hyderabad,0
+93707,UPI,Unknown,1
+89206,Bank Transfer,Mumbai,0
+18549,Card,Mumbai,0
+33636,Bank Transfer,Hyderabad,0
+64177,Bank Transfer,Mumbai,0
+38358,UPI,Unknown,0
+48402,Bank Transfer,Delhi,0
+28965,Bank Transfer,Mumbai,0
+6745,Bank Transfer,Unknown,1
+38100,Bank Transfer,Mumbai,0
+26837,Card,Hyderabad,0
+11585,UPI,Mumbai,0
+38665,UPI,Mumbai,0
+25622,Card,Delhi,0
+65255,Bank Transfer,Hyderabad,0
+55268,Card,Hyderabad,0
+52587,Bank Transfer,Delhi,0
+12442,Card,Mumbai,0
+40906,UPI,Unknown,0
+48870,UPI,Hyderabad,0
+78723,UPI,Hyderabad,0
+99885,Bank Transfer,Mumbai,1
+75729,Bank Transfer,Mumbai,0
+52703,Card,Hyderabad,0
+82074,Card,Mumbai,0
+26499,UPI,Unknown,0
+85482,Bank Transfer,Hyderabad,0
+81344,Card,Unknown,1
+76634,Bank Transfer,Unknown,1
+55206,Bank Transfer,Mumbai,0
+30778,UPI,Unknown,0
+76318,UPI,Mumbai,0
+63330,Bank Transfer,Delhi,0
+74155,Bank Transfer,Mumbai,0
+56473,Bank Transfer,Unknown,1
+31580,Bank Transfer,Delhi,0
+85330,UPI,Mumbai,0
+68936,Card,Unknown,0
+72358,UPI,Hyderabad,0
+40086,Card,Hyderabad,0
+24260,Bank Transfer,Mumbai,0
+85695,Card,Mumbai,0
+79211,UPI,Hyderabad,0
+65029,UPI,Unknown,0
+73606,Bank Transfer,Unknown,1
+35011,UPI,Unknown,0
+87227,Bank Transfer,Mumbai,0
+31921,UPI,Delhi,0
+75139,UPI,Delhi,0
+60635,Bank Transfer,Delhi,0
+84558,Card,Delhi,0
+12275,UPI,Delhi,0
+54871,Card,Mumbai,0
+87025,UPI,Mumbai,0
+66458,UPI,Delhi,0
+17427,UPI,Mumbai,0
+47157,UPI,Mumbai,0
+6250,Card,Delhi,0
+4525,Card,Unknown,0
+16132,UPI,Mumbai,0
+2298,UPI,Unknown,0
+60600,Card,Mumbai,0
+53494,Bank Transfer,Mumbai,0
+20179,Bank Transfer,Delhi,0
+36320,Card,Mumbai,0
+41974,UPI,Hyderabad,0
+13959,UPI,Hyderabad,0
+50560,Bank Transfer,Delhi,0
+31519,Bank Transfer,Unknown,1
+8805,Card,Unknown,0
+42980,Bank Transfer,Unknown,1
+23336,Card,Hyderabad,0
+88055,Bank Transfer,Unknown,1
+85614,Bank Transfer,Unknown,1
+15458,Bank Transfer,Delhi,0
+99813,UPI,Unknown,1
+95014,UPI,Hyderabad,1
+77018,UPI,Hyderabad,0
+14696,Bank Transfer,Hyderabad,0
+33672,Card,Delhi,0
+78857,Card,Delhi,0
+1379,Card,Mumbai,0
+63297,Card,Unknown,0
+62616,UPI,Delhi,0
+7183,UPI,Hyderabad,0
+17871,Bank Transfer,Hyderabad,0
+30075,Bank Transfer,Delhi,0
+45748,Card,Delhi,0
+48385,UPI,Delhi,0
+19163,Card,Mumbai,0
+67742,Bank Transfer,Hyderabad,0
+90193,Bank Transfer,Mumbai,1
+86243,Card,Mumbai,0
+37699,Bank Transfer,Unknown,1
+52020,Card,Hyderabad,0
+28629,UPI,Hyderabad,0
+36054,Card,Delhi,0
+27956,UPI,Delhi,0
+2673,UPI,Unknown,0
+78444,Bank Transfer,Mumbai,0
+35467,Bank Transfer,Delhi,0
+99708,Bank Transfer,Delhi,1
+60874,Card,Hyderabad,0
+23852,Card,Hyderabad,0
+55129,Bank Transfer,Delhi,0
+17785,Card,Hyderabad,0
+51793,Bank Transfer,Unknown,1
+56061,Card,Delhi,0
+77008,UPI,Hyderabad,0
+74632,UPI,Unknown,0
+82094,Bank Transfer,Hyderabad,0
+56233,Card,Hyderabad,0
+97525,Card,Hyderabad,1
+61368,UPI,Delhi,0
+92301,UPI,Mumbai,1
+38343,Bank Transfer,Hyderabad,0
+57484,UPI,Unknown,0
+31753,Bank Transfer,Delhi,0
+26757,UPI,Delhi,0
+40052,UPI,Unknown,0
+22280,Card,Hyderabad,0
+97532,UPI,Mumbai,1
+78511,UPI,Hyderabad,0
+1722,Bank Transfer,Unknown,1
+48856,UPI,Delhi,0
+40909,Bank Transfer,Mumbai,0
+16825,UPI,Delhi,0
+61496,UPI,Unknown,0
+51326,Bank Transfer,Hyderabad,0
+81282,Card,Mumbai,0
+82665,Bank Transfer,Delhi,0
+29502,Bank Transfer,Delhi,0
+4363,Bank Transfer,Delhi,0
+96623,Card,Hyderabad,1
+46928,UPI,Mumbai,0
+48024,Bank Transfer,Hyderabad,0
+74282,Bank Transfer,Hyderabad,0
+93165,Card,Hyderabad,1
+59152,Bank Transfer,Unknown,1
+11764,UPI,Unknown,0
+35837,Card,Unknown,0
+89663,UPI,Mumbai,0
+29473,UPI,Hyderabad,0
+36497,Card,Hyderabad,0
+86245,Bank Transfer,Unknown,1
+38809,UPI,Hyderabad,0
+61220,UPI,Hyderabad,0
+19350,UPI,Delhi,0
+21272,UPI,Hyderabad,0
+11655,Card,Delhi,0
+87510,Card,Hyderabad,0
+78717,UPI,Mumbai,0
+53376,Bank Transfer,Unknown,1
+57592,UPI,Delhi,0
+53102,Bank Transfer,Unknown,1
+89699,UPI,Delhi,0
+72455,Bank Transfer,Delhi,0
+91348,UPI,Delhi,1
+24862,Bank Transfer,Mumbai,0
+11146,UPI,Hyderabad,0
+97099,UPI,Delhi,1
+28869,Bank Transfer,Mumbai,0
+53402,Card,Delhi,0
+23250,Bank Transfer,Hyderabad,0
+68347,Card,Delhi,0
+4953,UPI,Mumbai,0
+94713,Bank Transfer,Hyderabad,1
+89499,Bank Transfer,Mumbai,0
+21892,Bank Transfer,Hyderabad,0
+59229,Card,Hyderabad,0
+74578,Card,Unknown,0
+67398,UPI,Unknown,0
+32087,Card,Unknown,0
+15950,Card,Hyderabad,0
+12212,UPI,Delhi,0
+24158,Bank Transfer,Mumbai,0
+45520,Bank Transfer,Mumbai,0
+38990,UPI,Mumbai,0
+66117,Bank Transfer,Unknown,1
+47404,Card,Hyderabad,0
+33021,UPI,Unknown,0
+1624,UPI,Delhi,0
+15148,UPI,Hyderabad,0
+35211,Bank Transfer,Mumbai,0
+38004,UPI,Unknown,0
+55012,UPI,Unknown,0
+34108,UPI,Delhi,0
+160,Bank Transfer,Delhi,0
+74766,Card,Unknown,0
+83659,UPI,Delhi,0
+55437,Card,Mumbai,0
+13450,Bank Transfer,Delhi,0
+24454,Bank Transfer,Delhi,0
+45286,Bank Transfer,Unknown,1
+28245,Bank Transfer,Unknown,1
+34120,Card,Hyderabad,0
+86223,UPI,Hyderabad,0
+75286,Bank Transfer,Unknown,1
+85569,Bank Transfer,Delhi,0
+20681,Card,Delhi,0
+89029,Card,Hyderabad,0
+23151,Bank Transfer,Hyderabad,0
+51574,UPI,Hyderabad,0
+91848,UPI,Mumbai,1
+69726,Bank Transfer,Mumbai,0
+7060,Card,Hyderabad,0
+35872,Bank Transfer,Delhi,0
+21620,Bank Transfer,Hyderabad,0
+49581,Card,Mumbai,0
+36508,Bank Transfer,Delhi,0
+94106,Bank Transfer,Mumbai,1
+57234,Bank Transfer,Delhi,0
+20591,Card,Mumbai,0
+1441,UPI,Delhi,0
+44723,UPI,Delhi,0
+90427,Card,Delhi,1
+438,UPI,Delhi,0
+71531,Bank Transfer,Unknown,1
+12354,UPI,Mumbai,0
+51960,Bank Transfer,Mumbai,0
+11444,UPI,Unknown,0
+1850,Card,Delhi,0
+54856,UPI,Delhi,0
+68057,UPI,Mumbai,0
+58153,UPI,Unknown,0
+70955,Card,Delhi,0
+15996,UPI,Delhi,0
+55861,Card,Delhi,0
+62652,Bank Transfer,Hyderabad,0
+77554,UPI,Unknown,1
+90700,Card,Delhi,1
+28035,Card,Hyderabad,0
+37741,UPI,Unknown,0
+29811,Bank Transfer,Delhi,0
+70442,Card,Mumbai,0
+12282,UPI,Hyderabad,0
+87933,Bank Transfer,Hyderabad,0
+56376,Card,Delhi,0
+19641,Card,Delhi,0
+94557,Bank Transfer,Hyderabad,1
+82410,Bank Transfer,Mumbai,0
+44913,UPI,Mumbai,0
+37298,UPI,Unknown,0
+8920,Card,Delhi,0
+24170,Bank Transfer,Mumbai,0
+69868,Bank Transfer,Unknown,1
+11222,Bank Transfer,Mumbai,0
+80659,Card,Delhi,0
+73643,Bank Transfer,Unknown,1
+83541,Bank Transfer,Unknown,1
+41886,Card,Unknown,0
+95034,UPI,Mumbai,1
+99904,UPI,Delhi,1
+6837,Card,Unknown,0
+36162,Bank Transfer,Hyderabad,0
+54337,Card,Delhi,0
+51671,UPI,Hyderabad,0
+25610,UPI,Hyderabad,0
+19526,Card,Unknown,0
+37365,Card,Unknown,0
+17950,UPI,Mumbai,0
+66250,Card,Mumbai,0
+87412,UPI,Mumbai,0
+89713,Card,Delhi,0
+75010,Card,Mumbai,0
+52475,Card,Hyderabad,0
+35535,UPI,Mumbai,0
+96543,Card,Unknown,1
+57232,UPI,Mumbai,0
+79045,UPI,Delhi,0
+82150,Card,Delhi,0
+95502,Card,Hyderabad,1
+3083,UPI,Delhi,0
+97341,UPI,Mumbai,1
+20762,Bank Transfer,Unknown,1
+23610,UPI,Delhi,0
+78287,Bank Transfer,Hyderabad,0
+41098,Bank Transfer,Mumbai,0
+56946,Bank Transfer,Hyderabad,0
+94171,Card,Delhi,1
+6740,Card,Delhi,0
+44647,UPI,Hyderabad,0
+54720,Bank Transfer,Mumbai,0
+15417,Card,Delhi,0
+7664,Card,Unknown,0
+27445,Card,Delhi,0
+94323,Card,Mumbai,1
+79373,Card,Delhi,0
+74959,Bank Transfer,Hyderabad,0
+80865,Bank Transfer,Delhi,0
+74138,Bank Transfer,Delhi,0
+52493,Bank Transfer,Mumbai,0
+66181,UPI,Hyderabad,0
+29530,Bank Transfer,Mumbai,0
+75632,Card,Delhi,0
+27888,Bank Transfer,Unknown,1
+95605,UPI,Delhi,1
+48643,Card,Mumbai,0
+14019,Bank Transfer,Unknown,1
+69446,Bank Transfer,Mumbai,0
+96222,Bank Transfer,Mumbai,1
+40074,Card,Hyderabad,0
+16471,Card,Unknown,0
+45184,UPI,Delhi,0
+29729,Card,Mumbai,0
+51284,Card,Delhi,0
+62016,Bank Transfer,Hyderabad,0
+74072,Card,Hyderabad,0
+62287,Bank Transfer,Unknown,1
+13084,Bank Transfer,Hyderabad,0
+33139,Card,Hyderabad,0
+85531,UPI,Delhi,0
+83791,UPI,Hyderabad,0
+58706,Card,Hyderabad,0
+10716,UPI,Mumbai,0
+50172,Bank Transfer,Hyderabad,0
+24674,Bank Transfer,Mumbai,0
+3530,Card,Hyderabad,0
+12776,UPI,Hyderabad,0
+10916,UPI,Unknown,0
+32833,Bank Transfer,Unknown,1
+85780,Card,Mumbai,0
+2150,UPI,Hyderabad,0
+34033,Card,Delhi,0
+25051,UPI,Unknown,0
+32513,Bank Transfer,Delhi,0
+34901,Bank Transfer,Unknown,1
+55719,Card,Unknown,0
+33013,Bank Transfer,Hyderabad,0
+40700,UPI,Unknown,0
+57875,Bank Transfer,Delhi,0
+90916,Card,Unknown,1
+90193,Card,Mumbai,1
+35500,Card,Hyderabad,0
+4594,UPI,Hyderabad,0
+80788,UPI,Mumbai,0
+89531,UPI,Mumbai,0
+74791,UPI,Mumbai,0
+97519,UPI,Unknown,1
+43101,Bank Transfer,Hyderabad,0
+67464,UPI,Mumbai,0
+45128,UPI,Unknown,0
+97759,Bank Transfer,Mumbai,1
+37673,UPI,Delhi,0
+906,Card,Delhi,0
+56738,UPI,Hyderabad,0
+29857,UPI,Unknown,0
+34736,Card,Delhi,0
+80197,Card,Delhi,0
+48380,Card,Unknown,0
+24362,Card,Mumbai,0
+80535,UPI,Unknown,1
+62311,Card,Mumbai,0
+54942,Card,Delhi,0
+57079,Bank Transfer,Delhi,0
+81570,Card,Delhi,0
+38297,Card,Hyderabad,0
+41944,Bank Transfer,Hyderabad,0
+64854,Bank Transfer,Hyderabad,0
+34257,UPI,Unknown,0
+77229,Bank Transfer,Delhi,0
+40142,UPI,Delhi,0
+61765,Bank Transfer,Unknown,1
+82956,Bank Transfer,Hyderabad,0
+27476,UPI,Unknown,0
+55654,Bank Transfer,Hyderabad,0
+14299,UPI,Delhi,0
+81512,Bank Transfer,Mumbai,0
+51048,Card,Hyderabad,0
+73881,Bank Transfer,Delhi,0
+72850,UPI,Delhi,0
+66362,Bank Transfer,Mumbai,0
+46700,UPI,Delhi,0
+76998,UPI,Delhi,0
+62583,Card,Hyderabad,0
+18397,Card,Hyderabad,0
+30548,UPI,Mumbai,0
+26272,Bank Transfer,Mumbai,0
+42974,UPI,Delhi,0
+7757,UPI,Hyderabad,0
+84486,Bank Transfer,Mumbai,0
+25525,Bank Transfer,Mumbai,0
+26785,Bank Transfer,Unknown,1
+24678,Bank Transfer,Mumbai,0
+28931,UPI,Delhi,0
+8006,UPI,Hyderabad,0
+61513,Card,Mumbai,0
+54128,UPI,Unknown,0
+7387,Bank Transfer,Hyderabad,0
+33760,Card,Mumbai,0
+75858,Bank Transfer,Unknown,1
+60604,UPI,Mumbai,0
+59820,Card,Hyderabad,0
+34801,Bank Transfer,Hyderabad,0
+83400,Card,Hyderabad,0
+17774,Card,Delhi,0
+83660,UPI,Mumbai,0
+23974,Bank Transfer,Delhi,0
+43742,Card,Hyderabad,0
+97920,Card,Unknown,1
+65260,Bank Transfer,Mumbai,0
+17702,Card,Delhi,0
+88901,Card,Mumbai,0
+26031,Card,Unknown,0
+94477,Bank Transfer,Delhi,1
+29292,Bank Transfer,Hyderabad,0
+46642,Bank Transfer,Delhi,0
+42620,Bank Transfer,Mumbai,0
+64872,UPI,Mumbai,0
+58862,Card,Mumbai,0
+50206,Bank Transfer,Mumbai,0
+81221,Card,Hyderabad,0
+25659,Card,Delhi,0
+33842,UPI,Hyderabad,0
+69769,Bank Transfer,Hyderabad,0
+80299,Bank Transfer,Hyderabad,0
+21854,Card,Mumbai,0
+4072,Bank Transfer,Mumbai,0
+70931,Card,Mumbai,0
+41973,Card,Delhi,0
+94761,UPI,Unknown,1
+10003,UPI,Mumbai,0
+3120,UPI,Delhi,0
+41855,Card,Mumbai,0
+86056,Bank Transfer,Mumbai,0
+87088,UPI,Hyderabad,0
+45748,Bank Transfer,Hyderabad,0
+9616,UPI,Hyderabad,0
+2496,UPI,Delhi,0
+84182,Card,Unknown,1
+19229,UPI,Unknown,0
+1691,UPI,Delhi,0
+11403,Card,Mumbai,0
+30661,Bank Transfer,Delhi,0
+71819,UPI,Mumbai,0
+92208,Card,Delhi,1
+99716,UPI,Delhi,1
+86331,Card,Delhi,0
+7414,Bank Transfer,Unknown,1
+19723,Bank Transfer,Hyderabad,0
+67775,Card,Delhi,0
+96926,Card,Unknown,1
+65182,Card,Hyderabad,0
+83724,Bank Transfer,Hyderabad,0
+33230,UPI,Delhi,0
+51856,Bank Transfer,Mumbai,0
+97724,Card,Mumbai,1
+26392,Card,Mumbai,0
+86306,Bank Transfer,Delhi,0
+69374,Card,Mumbai,0
+2569,Bank Transfer,Unknown,1
+54047,Card,Unknown,0
+22634,UPI,Unknown,0
+63720,UPI,Unknown,0
+48974,Card,Hyderabad,0
+49808,Bank Transfer,Unknown,1
+74653,UPI,Mumbai,0
+68444,Bank Transfer,Delhi,0
+49238,Card,Mumbai,0
+54402,Bank Transfer,Unknown,1
+47738,UPI,Hyderabad,0
+78349,Bank Transfer,Unknown,1
+2819,Bank Transfer,Delhi,0
+22990,Card,Mumbai,0
+77336,Card,Delhi,0
+36609,Card,Delhi,0
+42634,UPI,Delhi,0
+92341,UPI,Mumbai,1
+18887,Card,Unknown,0
+48945,Card,Delhi,0
+58032,UPI,Mumbai,0
+92224,UPI,Hyderabad,1
+91759,UPI,Mumbai,1
+33162,UPI,Hyderabad,0
+75813,Card,Mumbai,0
+87363,UPI,Unknown,1
+95856,Card,Delhi,1
+60561,Bank Transfer,Unknown,1
+75518,Bank Transfer,Mumbai,0
+66772,UPI,Delhi,0
+34932,Bank Transfer,Hyderabad,0
+32066,Bank Transfer,Mumbai,0
+72645,Bank Transfer,Delhi,0
+13087,UPI,Hyderabad,0
+37411,UPI,Hyderabad,0
+31675,Bank Transfer,Unknown,1
+63952,Card,Mumbai,0
+1107,Bank Transfer,Hyderabad,0
+71081,UPI,Delhi,0
+76342,UPI,Hyderabad,0
+47617,UPI,Hyderabad,0
+29357,Bank Transfer,Unknown,1
+87372,Card,Unknown,1
+42307,UPI,Delhi,0
+13381,UPI,Unknown,0
+61346,Bank Transfer,Hyderabad,0
+1535,Card,Hyderabad,0
+98975,Bank Transfer,Unknown,1
+91457,UPI,Hyderabad,1
+26760,Card,Hyderabad,0
+5184,Card,Delhi,0
+82297,UPI,Unknown,1
+13607,Card,Hyderabad,0
+72695,Card,Unknown,0
+83907,Bank Transfer,Delhi,0
+45639,UPI,Unknown,0
+7591,UPI,Hyderabad,0
+50292,UPI,Unknown,0
+80495,UPI,Hyderabad,0
+63988,UPI,Hyderabad,0
+73709,Card,Hyderabad,0
+9177,Bank Transfer,Delhi,0
+21053,UPI,Unknown,0
+77019,Bank Transfer,Delhi,0
+67989,Bank Transfer,Unknown,1
+23921,Card,Delhi,0
+37667,UPI,Mumbai,0
+24960,Card,Hyderabad,0
+21295,UPI,Hyderabad,0
+77575,Card,Delhi,0
+90974,Bank Transfer,Mumbai,1
+87366,UPI,Hyderabad,0
+21527,Bank Transfer,Unknown,1
+27183,Bank Transfer,Delhi,0
+87146,Card,Hyderabad,0
+57472,UPI,Hyderabad,0
+44164,Bank Transfer,Delhi,0
+7913,Card,Delhi,0
+31698,UPI,Unknown,0
+93206,UPI,Unknown,1
+27182,Bank Transfer,Hyderabad,0
+29341,UPI,Hyderabad,0
+96314,Bank Transfer,Delhi,1
+44669,UPI,Hyderabad,0
+11845,Card,Hyderabad,0
+26129,Bank Transfer,Delhi,0
+13125,Bank Transfer,Hyderabad,0
+14388,UPI,Hyderabad,0
+89286,UPI,Mumbai,0
+6640,Bank Transfer,Unknown,1
+97868,UPI,Delhi,1
+82058,Card,Mumbai,0
+68978,UPI,Unknown,0
+41946,Card,Unknown,0
+76032,Card,Unknown,1
+17582,Card,Mumbai,0
+23511,Card,Mumbai,0
+51075,Card,Unknown,0
+60645,UPI,Hyderabad,0
+78897,Card,Hyderabad,0
+52407,UPI,Mumbai,0
+3193,Card,Mumbai,0
+77358,Bank Transfer,Mumbai,0
+22142,Card,Unknown,0
+53030,Bank Transfer,Hyderabad,0
+44513,Card,Mumbai,0
+93723,Card,Mumbai,1
+97983,Card,Delhi,1
+33856,Bank Transfer,Unknown,1
+53368,Bank Transfer,Delhi,0
+39314,Card,Hyderabad,0
+81971,UPI,Delhi,0
+28702,Card,Delhi,0
+53431,Bank Transfer,Delhi,0
+49001,Card,Unknown,0
+63516,Bank Transfer,Hyderabad,0
+32296,Bank Transfer,Delhi,0
+5726,Bank Transfer,Unknown,1
+7524,Card,Hyderabad,0
+12957,Bank Transfer,Mumbai,0
+20082,Bank Transfer,Delhi,0
+77061,Card,Hyderabad,0
+2080,Bank Transfer,Delhi,0
+48390,Card,Mumbai,0
+26531,Bank Transfer,Hyderabad,0
+85076,UPI,Unknown,1
+82811,UPI,Hyderabad,0
+26485,Bank Transfer,Unknown,1
+38258,UPI,Hyderabad,0
+23119,Card,Unknown,0
+18739,UPI,Mumbai,0
+85630,Bank Transfer,Mumbai,0
+21663,Bank Transfer,Mumbai,0
+39441,Card,Hyderabad,0
+5876,Bank Transfer,Mumbai,0
+36544,Card,Delhi,0
+69016,UPI,Mumbai,0
+8811,UPI,Unknown,0
+74418,Card,Unknown,0
+83070,Card,Unknown,1
+85653,Bank Transfer,Hyderabad,0
+30807,UPI,Delhi,0
+39210,Card,Mumbai,0
+61888,UPI,Delhi,0
+82979,Card,Delhi,0
+38927,UPI,Unknown,0
+5755,Bank Transfer,Unknown,1
+44959,UPI,Unknown,0
+53725,UPI,Hyderabad,0
+52198,UPI,Delhi,0
+15351,UPI,Delhi,0
+626,UPI,Hyderabad,0
+68860,Bank Transfer,Hyderabad,0
+47937,Card,Hyderabad,0
+11636,UPI,Delhi,0
+28641,Bank Transfer,Delhi,0
+79183,UPI,Unknown,1
+51127,UPI,Unknown,0
+34631,Card,Delhi,0
+8812,UPI,Unknown,0
+65555,Bank Transfer,Hyderabad,0
+74844,Bank Transfer,Mumbai,0
+5209,Card,Unknown,0
+49368,UPI,Delhi,0
+54715,Bank Transfer,Unknown,1
+82603,UPI,Unknown,1
+29859,UPI,Unknown,0
+85808,UPI,Mumbai,0
+60212,Card,Hyderabad,0
+26689,UPI,Delhi,0
+30115,Bank Transfer,Mumbai,0
+29109,UPI,Delhi,0
+83409,Bank Transfer,Delhi,0
+62146,UPI,Delhi,0
+26243,Bank Transfer,Mumbai,0
+6254,Bank Transfer,Hyderabad,0
+21904,UPI,Delhi,0
+41788,UPI,Hyderabad,0
+64388,Bank Transfer,Hyderabad,0
+51295,Card,Unknown,0
+20681,UPI,Mumbai,0
+52748,Card,Mumbai,0
+30187,UPI,Unknown,0
+50030,UPI,Unknown,0
+33081,UPI,Hyderabad,0
+69398,UPI,Delhi,0
+46267,Card,Mumbai,0
+75404,UPI,Delhi,0
+43508,Bank Transfer,Delhi,0
+39599,Bank Transfer,Unknown,1
+52369,Card,Delhi,0
+38659,UPI,Hyderabad,0
+74419,Bank Transfer,Unknown,1
+95417,Card,Delhi,1
+96447,UPI,Unknown,1
+48887,Bank Transfer,Hyderabad,0
+35588,Bank Transfer,Hyderabad,0
+74541,Card,Delhi,0
+74763,UPI,Unknown,0
+22531,UPI,Delhi,0
+61781,Bank Transfer,Delhi,0
+63583,Bank Transfer,Unknown,1
+49253,Bank Transfer,Delhi,0
+6468,UPI,Hyderabad,0
+27524,Card,Unknown,0
+45104,Card,Unknown,0
+83969,UPI,Unknown,1
+88752,Card,Unknown,1
+57085,Bank Transfer,Delhi,0
+50169,Card,Delhi,0
+52426,Card,Hyderabad,0
+81161,Card,Mumbai,0
+23498,Bank Transfer,Mumbai,0
+98493,UPI,Hyderabad,1
+50961,Bank Transfer,Mumbai,0
+75997,UPI,Hyderabad,0
+82005,UPI,Delhi,0
+68677,UPI,Unknown,0
+65741,Card,Unknown,0
+9178,Card,Delhi,0
+25103,UPI,Unknown,0
+62868,UPI,Unknown,0
+51147,Card,Mumbai,0
+71726,Bank Transfer,Delhi,0
+57760,UPI,Mumbai,0
+49886,Bank Transfer,Mumbai,0
+2025,Card,Unknown,0
+84076,UPI,Unknown,1
+26115,Bank Transfer,Delhi,0
+33420,Bank Transfer,Unknown,1
+64981,Bank Transfer,Unknown,1
+90927,Card,Delhi,1
+26389,Card,Unknown,0
+3489,Bank Transfer,Mumbai,0
+25783,Bank Transfer,Delhi,0
+13729,Card,Unknown,0
+61650,Bank Transfer,Hyderabad,0
+24926,Bank Transfer,Delhi,0
+26730,Card,Delhi,0
+98862,Bank Transfer,Hyderabad,1
+46263,Bank Transfer,Unknown,1
+98611,Bank Transfer,Unknown,1
+66535,Card,Delhi,0
+11753,Bank Transfer,Delhi,0
+28061,Card,Unknown,0
+82041,Card,Unknown,1
+74237,UPI,Mumbai,0
+33762,UPI,Delhi,0
+98918,Bank Transfer,Delhi,1
+56546,Card,Hyderabad,0
+21388,UPI,Mumbai,0
+95181,Bank Transfer,Unknown,1
+36977,UPI,Mumbai,0
+15413,UPI,Unknown,0
+80985,Card,Unknown,1
+72815,Card,Mumbai,0
+10426,UPI,Delhi,0
+1660,UPI,Unknown,0
+79248,Card,Mumbai,0
+83286,Bank Transfer,Hyderabad,0
+26845,Card,Mumbai,0
+31990,UPI,Hyderabad,0
+20122,Bank Transfer,Unknown,1
+52679,UPI,Mumbai,0
+70416,Bank Transfer,Mumbai,0
+83947,UPI,Hyderabad,0
+28480,Bank Transfer,Mumbai,0
+2456,Bank Transfer,Mumbai,0
+70426,UPI,Unknown,0
+92547,Bank Transfer,Mumbai,1
+89999,Card,Delhi,0
+20149,UPI,Hyderabad,0
+75817,Card,Mumbai,0
+16182,UPI,Hyderabad,0
+761,Bank Transfer,Hyderabad,0
+37512,Bank Transfer,Hyderabad,0
+3020,Bank Transfer,Mumbai,0
+91294,UPI,Mumbai,1
+60415,Card,Hyderabad,0
+79661,Card,Delhi,0
+9046,UPI,Hyderabad,0
+94342,UPI,Delhi,1
+45600,Card,Hyderabad,0
+16409,Card,Unknown,0
+55330,Card,Hyderabad,0
+98756,Card,Hyderabad,1
+30127,UPI,Mumbai,0
+72641,UPI,Delhi,0
+59421,Bank Transfer,Unknown,1
+1056,Card,Delhi,0
+74231,Bank Transfer,Unknown,1
+48008,UPI,Hyderabad,0
+78439,UPI,Mumbai,0
+26063,Bank Transfer,Mumbai,0
+39543,Card,Delhi,0
+99359,Card,Mumbai,1
+39163,Card,Delhi,0
+80918,Card,Delhi,0
+4803,Bank Transfer,Unknown,1
+65228,Bank Transfer,Delhi,0
+72199,UPI,Unknown,0
+25949,Card,Mumbai,0
+31960,Card,Delhi,0
+31685,Card,Delhi,0
+22115,Bank Transfer,Hyderabad,0
+77639,Card,Delhi,0
+43685,Bank Transfer,Delhi,0
+27058,Card,Hyderabad,0
+26117,Card,Hyderabad,0
+76807,UPI,Mumbai,0
+45450,Card,Delhi,0
+12301,Card,Mumbai,0
+29526,UPI,Mumbai,0
+17878,Bank Transfer,Hyderabad,0
+45341,Bank Transfer,Unknown,1
+42329,Card,Mumbai,0
+86752,Bank Transfer,Unknown,1
+48464,Card,Delhi,0
+98933,UPI,Hyderabad,1
+84978,UPI,Delhi,0
+57156,Card,Delhi,0
+27590,UPI,Hyderabad,0
+20075,UPI,Delhi,0
+26823,Card,Hyderabad,0
+23379,Card,Unknown,0
+78401,UPI,Delhi,0
+11661,Bank Transfer,Hyderabad,0
+66161,Bank Transfer,Mumbai,0
+88497,Card,Delhi,0
+49253,Card,Unknown,0
+33242,Bank Transfer,Hyderabad,0
+27016,UPI,Delhi,0
+64424,Bank Transfer,Delhi,0
+45065,Bank Transfer,Delhi,0
+4748,Bank Transfer,Unknown,1
+35233,Bank Transfer,Hyderabad,0
+50777,Card,Mumbai,0
+96159,Card,Mumbai,1
+94688,UPI,Mumbai,1
+98417,UPI,Hyderabad,1
+70235,UPI,Mumbai,0
+35146,UPI,Unknown,0
+47164,Bank Transfer,Hyderabad,0
+69450,Card,Delhi,0
+45993,Card,Unknown,0
+61372,UPI,Delhi,0
+92252,UPI,Mumbai,1
+67749,Bank Transfer,Unknown,1
+64774,Bank Transfer,Hyderabad,0
+13860,UPI,Unknown,0
+22027,Card,Delhi,0
+86575,Card,Hyderabad,0
+61467,Card,Unknown,0
+98055,UPI,Unknown,1
+12688,Card,Unknown,0
+52333,Bank Transfer,Unknown,1
+44838,Bank Transfer,Hyderabad,0
+33497,UPI,Delhi,0
+82289,Bank Transfer,Unknown,1
+76467,UPI,Hyderabad,0
+71360,Card,Delhi,0
+76719,Card,Unknown,1
+19916,Card,Delhi,0
+42340,Bank Transfer,Delhi,0
+6376,UPI,Hyderabad,0
+79630,Card,Delhi,0
+23599,UPI,Hyderabad,0
+88676,Card,Unknown,1
+82595,Bank Transfer,Delhi,0
+71735,Bank Transfer,Delhi,0
+85212,UPI,Mumbai,0
+36046,Bank Transfer,Unknown,1
+55304,Bank Transfer,Unknown,1
+51986,UPI,Mumbai,0
+71752,Card,Mumbai,0
+15663,Bank Transfer,Hyderabad,0
+92424,UPI,Hyderabad,1
+92564,Bank Transfer,Delhi,1
+9947,Bank Transfer,Delhi,0
+26255,Bank Transfer,Delhi,0
+79771,Bank Transfer,Delhi,0
+83410,UPI,Hyderabad,0
+67378,UPI,Unknown,0
+18409,UPI,Delhi,0
+719,Bank Transfer,Unknown,1
+83294,Bank Transfer,Delhi,0
+50208,Bank Transfer,Mumbai,0
+34807,UPI,Delhi,0
+20437,Bank Transfer,Delhi,0
+81637,Card,Delhi,0
+66604,Bank Transfer,Hyderabad,0
+47714,Card,Mumbai,0
+91528,Bank Transfer,Delhi,1
+91255,UPI,Delhi,1
+381,Bank Transfer,Unknown,1
+27520,Card,Mumbai,0
+80996,Card,Delhi,0
+39130,Bank Transfer,Unknown,1
+1158,Card,Unknown,0
+86313,Card,Hyderabad,0
+76360,UPI,Unknown,1
+28504,Bank Transfer,Delhi,0
+29956,Bank Transfer,Hyderabad,0
+9300,Bank Transfer,Hyderabad,0
+64278,Card,Delhi,0
+34097,Bank Transfer,Mumbai,0
+25711,Bank Transfer,Unknown,1
+41335,UPI,Hyderabad,0
+35157,UPI,Mumbai,0
+1339,UPI,Delhi,0
+65761,Card,Unknown,0
+45372,Bank Transfer,Unknown,1
+89493,UPI,Hyderabad,0
+61312,UPI,Unknown,0
+15498,UPI,Unknown,0
+56603,Bank Transfer,Unknown,1
+6738,Bank Transfer,Unknown,1
+6670,Bank Transfer,Delhi,0
+68885,Card,Mumbai,0
+9210,Card,Delhi,0
+79241,UPI,Delhi,0
+12215,Bank Transfer,Hyderabad,0
+39162,UPI,Unknown,0
+23011,Bank Transfer,Delhi,0
+32656,Bank Transfer,Unknown,1
+78231,Bank Transfer,Delhi,0
+2069,Card,Delhi,0
+43853,Card,Hyderabad,0
+82911,Bank Transfer,Mumbai,0
+4570,UPI,Mumbai,0
+10325,Bank Transfer,Delhi,0
+23296,Bank Transfer,Hyderabad,0
+13769,UPI,Unknown,0
+37480,Bank Transfer,Unknown,1
+48420,UPI,Delhi,0
+47514,Card,Mumbai,0
+15677,Card,Hyderabad,0
+88109,UPI,Mumbai,0
+55509,Card,Unknown,0
+28725,Card,Mumbai,0
+81140,UPI,Unknown,1
+24189,Card,Hyderabad,0
+36587,Bank Transfer,Hyderabad,0
+65938,Bank Transfer,Delhi,0
+97099,UPI,Delhi,1
+94895,Card,Mumbai,1
+50238,Bank Transfer,Hyderabad,0
+42923,Bank Transfer,Hyderabad,0
+37308,Card,Delhi,0
+54161,Card,Unknown,0
+30759,Bank Transfer,Mumbai,0
+31990,Bank Transfer,Mumbai,0
+79234,UPI,Delhi,0
+47155,UPI,Hyderabad,0
+19608,Bank Transfer,Delhi,0
+42387,UPI,Delhi,0
+79016,Bank Transfer,Delhi,0
+27084,Bank Transfer,Delhi,0
+8225,UPI,Unknown,0
+36159,UPI,Unknown,0
+69669,Card,Hyderabad,0
+17187,Card,Delhi,0
+5804,Card,Unknown,0
+60676,Bank Transfer,Hyderabad,0
+73484,UPI,Delhi,0
+87228,Bank Transfer,Mumbai,0
+72560,UPI,Unknown,0
+27308,Bank Transfer,Hyderabad,0
+85250,Card,Mumbai,0
+66124,Card,Delhi,0
+39982,Card,Delhi,0
+26023,Bank Transfer,Delhi,0
+29265,UPI,Unknown,0
+67303,UPI,Hyderabad,0
+91849,Card,Mumbai,1
+4214,Card,Hyderabad,0
+65065,Card,Unknown,0
+36421,Card,Hyderabad,0
+73397,UPI,Unknown,0
+96752,Bank Transfer,Delhi,1
+99404,Bank Transfer,Mumbai,1
+25526,Bank Transfer,Delhi,0
+17872,Bank Transfer,Hyderabad,0
+3812,Card,Delhi,0
+1467,Card,Mumbai,0
+91836,Card,Delhi,1
+52024,Bank Transfer,Mumbai,0
+3826,Card,Mumbai,0
+89252,Card,Delhi,0
+27823,UPI,Unknown,0
+9208,UPI,Hyderabad,0
+77814,Card,Unknown,1
+35743,UPI,Unknown,0
+31424,UPI,Delhi,0
+83460,Card,Hyderabad,0
+9027,Card,Hyderabad,0
+93780,Card,Unknown,1
+96646,Card,Delhi,1
+22543,Bank Transfer,Hyderabad,0
+80073,Bank Transfer,Unknown,1
+63549,Card,Hyderabad,0
+76843,UPI,Delhi,0
+60333,Card,Delhi,0
+25637,Card,Delhi,0
+77676,UPI,Hyderabad,0
+22712,Bank Transfer,Mumbai,0
+94077,Card,Hyderabad,1
+6571,Card,Mumbai,0
+35731,Bank Transfer,Delhi,0
+92159,Bank Transfer,Unknown,1
+31448,UPI,Mumbai,0
+64832,Bank Transfer,Delhi,0
+1277,Bank Transfer,Delhi,0
+4860,Bank Transfer,Mumbai,0
+32879,UPI,Unknown,0
+21736,Bank Transfer,Delhi,0
+81989,Bank Transfer,Mumbai,0
+53651,UPI,Unknown,0
+11656,Bank Transfer,Unknown,1
+27698,Bank Transfer,Delhi,0
+11663,UPI,Hyderabad,0
+46919,Card,Hyderabad,0
+73870,UPI,Delhi,0
+91155,Bank Transfer,Unknown,1
+27066,Bank Transfer,Delhi,0
+81809,Bank Transfer,Mumbai,0
+59989,UPI,Hyderabad,0
+27087,Bank Transfer,Mumbai,0
+78814,Bank Transfer,Delhi,0
+58448,UPI,Delhi,0
+24696,Card,Unknown,0
+33274,Card,Unknown,0
+64206,Bank Transfer,Unknown,1
+70067,UPI,Mumbai,0
+59282,Bank Transfer,Unknown,1
+93400,UPI,Delhi,1
+87263,UPI,Unknown,1
+39410,Card,Hyderabad,0
+56188,Card,Unknown,0
+9006,UPI,Mumbai,0
+37014,Bank Transfer,Hyderabad,0
+45479,Card,Hyderabad,0
+78712,Bank Transfer,Hyderabad,0
+37750,Card,Mumbai,0
+46981,Card,Delhi,0
+46513,Bank Transfer,Unknown,1
+6112,Card,Hyderabad,0
+50215,Card,Hyderabad,0
+7251,Bank Transfer,Hyderabad,0
+57816,Card,Delhi,0
+93847,Card,Delhi,1
+92753,Card,Mumbai,1
+36478,Bank Transfer,Delhi,0
+42752,UPI,Unknown,0
+72530,Bank Transfer,Mumbai,0
+13567,UPI,Mumbai,0
+31110,Card,Unknown,0
+54791,UPI,Unknown,0
+64257,Bank Transfer,Unknown,1
+12389,Bank Transfer,Mumbai,0
+45076,Card,Mumbai,0
+43696,UPI,Mumbai,0
+23271,Card,Unknown,0
+86465,Card,Unknown,1
+99690,Bank Transfer,Hyderabad,1
+44239,UPI,Delhi,0
+48813,UPI,Hyderabad,0
+29834,UPI,Unknown,0
+72688,UPI,Mumbai,0
+63746,Card,Unknown,0
+3754,Card,Delhi,0
+89122,Bank Transfer,Hyderabad,0
+18843,Card,Hyderabad,0
+48468,Card,Mumbai,0
+90125,Bank Transfer,Hyderabad,1
+74272,Bank Transfer,Hyderabad,0
+6541,Bank Transfer,Unknown,1
+24711,Card,Hyderabad,0
+12249,Card,Hyderabad,0
+59289,Bank Transfer,Hyderabad,0
+21775,Bank Transfer,Mumbai,0
+71131,Bank Transfer,Mumbai,0
+42768,Card,Unknown,0
+13773,Card,Hyderabad,0
+76766,UPI,Mumbai,0
+88304,Card,Mumbai,0
+80858,Card,Unknown,1
+65529,Card,Delhi,0
+23769,Bank Transfer,Hyderabad,0
+34168,Card,Mumbai,0
+88889,Bank Transfer,Unknown,1
+9535,UPI,Unknown,0
+94188,UPI,Unknown,1
+52349,Bank Transfer,Mumbai,0
+37484,Bank Transfer,Hyderabad,0
+82029,Bank Transfer,Delhi,0
+76253,Card,Hyderabad,0
+75488,UPI,Unknown,1
+31501,Bank Transfer,Unknown,1
+71931,Card,Delhi,0
+34184,UPI,Hyderabad,0
+55926,Card,Unknown,0
+36551,UPI,Unknown,0
+7327,Card,Hyderabad,0
+32010,UPI,Unknown,0
+36141,UPI,Hyderabad,0
+89020,Card,Unknown,1
+65781,Bank Transfer,Hyderabad,0
+81671,UPI,Delhi,0
+65581,Bank Transfer,Unknown,1
+68676,Card,Delhi,0
+64274,Bank Transfer,Unknown,1
+26260,Bank Transfer,Unknown,1
+17733,Bank Transfer,Mumbai,0
+94980,Bank Transfer,Hyderabad,1
+17114,Bank Transfer,Delhi,0
+80632,UPI,Delhi,0
+49204,UPI,Delhi,0
+41721,UPI,Hyderabad,0
+77331,Card,Mumbai,0
+68488,Bank Transfer,Delhi,0
+16114,UPI,Hyderabad,0
+92678,Card,Unknown,1
+33855,UPI,Delhi,0
+40490,UPI,Delhi,0
+23811,Bank Transfer,Mumbai,0
+91758,Card,Delhi,1
+58093,Bank Transfer,Delhi,0
+74796,Bank Transfer,Unknown,1
+27313,UPI,Hyderabad,0
+57884,Bank Transfer,Hyderabad,0
+7521,Card,Mumbai,0
+87036,Bank Transfer,Unknown,1
+99173,Bank Transfer,Hyderabad,1
+17827,Bank Transfer,Unknown,1
+4458,UPI,Hyderabad,0
+65208,Card,Unknown,0
+94118,UPI,Mumbai,1
+32217,UPI,Delhi,0
+88800,UPI,Mumbai,0
+32010,UPI,Hyderabad,0
+98132,UPI,Mumbai,1
+55854,Card,Delhi,0
+62538,Bank Transfer,Mumbai,0
+29471,UPI,Hyderabad,0
+51601,UPI,Hyderabad,0
+61046,Card,Mumbai,0
+38567,Card,Delhi,0
+17725,Bank Transfer,Mumbai,0
+33993,Card,Delhi,0
+76429,Bank Transfer,Unknown,1
+31107,UPI,Delhi,0
+91402,UPI,Unknown,1
+39632,Bank Transfer,Mumbai,0
+54353,Card,Delhi,0
+12423,Bank Transfer,Unknown,1
+73479,Card,Unknown,0
+14310,UPI,Unknown,0
+16556,Card,Hyderabad,0
+31467,Bank Transfer,Mumbai,0
+54724,Bank Transfer,Unknown,1
+10206,UPI,Delhi,0
+68108,Card,Unknown,0
+72340,Card,Hyderabad,0
+64415,Card,Mumbai,0
+69349,UPI,Hyderabad,0
+70687,Card,Hyderabad,0
+10856,Bank Transfer,Hyderabad,0
+68111,Card,Delhi,0
+36478,UPI,Mumbai,0
+4355,Card,Mumbai,0
+14584,Card,Delhi,0
+56649,Bank Transfer,Mumbai,0
+34603,Card,Hyderabad,0
+73894,Bank Transfer,Mumbai,0
+45213,Bank Transfer,Delhi,0
+74169,UPI,Hyderabad,0
+98217,Bank Transfer,Delhi,1
+5349,Bank Transfer,Unknown,1
+19301,UPI,Hyderabad,0
+58676,Bank Transfer,Hyderabad,0
+9786,UPI,Mumbai,0
+53463,Card,Hyderabad,0
+97643,UPI,Delhi,1
+761,Bank Transfer,Mumbai,0
+44943,UPI,Unknown,0
+95773,Bank Transfer,Delhi,1
+61063,Card,Unknown,0
+42928,UPI,Unknown,0
+48704,Card,Unknown,0
+10626,Bank Transfer,Hyderabad,0
+69010,Bank Transfer,Delhi,0
+25692,Card,Delhi,0
+29082,UPI,Hyderabad,0
+307,UPI,Mumbai,0
+88833,Bank Transfer,Unknown,1
+99036,Card,Delhi,1
+68719,Card,Hyderabad,0
+29428,UPI,Unknown,0
+46579,UPI,Mumbai,0
+20203,UPI,Mumbai,0
+39991,Card,Unknown,0
+10854,UPI,Mumbai,0
+81537,UPI,Delhi,0
+98640,Bank Transfer,Delhi,1
+73082,UPI,Delhi,0
+56022,UPI,Mumbai,0
+48331,Card,Delhi,0
+29401,Card,Hyderabad,0
+91752,Bank Transfer,Delhi,1
+62811,UPI,Delhi,0
+41423,Bank Transfer,Mumbai,0
+18852,Card,Delhi,0
+98012,Bank Transfer,Unknown,1
+82305,Card,Hyderabad,0
+98552,Bank Transfer,Mumbai,1
+13495,Bank Transfer,Hyderabad,0
+86057,UPI,Unknown,1
+56373,Bank Transfer,Mumbai,0
+91978,UPI,Mumbai,1
+4995,UPI,Delhi,0
+76659,UPI,Hyderabad,0
+10799,UPI,Unknown,0
+65161,Bank Transfer,Unknown,1
+9815,Card,Mumbai,0
+19269,Card,Delhi,0
+16263,Card,Mumbai,0
+5882,Bank Transfer,Mumbai,0
+88277,UPI,Mumbai,0
+84428,Card,Mumbai,0
+35685,Bank Transfer,Unknown,1
+30782,UPI,Unknown,0
+47964,Card,Mumbai,0
+84516,UPI,Mumbai,0
+55214,Card,Delhi,0
+38167,Card,Mumbai,0
+42785,Card,Unknown,0
+18173,UPI,Hyderabad,0
+36135,Bank Transfer,Unknown,1
+65077,UPI,Delhi,0
+90473,Card,Unknown,1
+83462,UPI,Hyderabad,0
+90617,Bank Transfer,Mumbai,1
+65550,UPI,Hyderabad,0
+10482,Bank Transfer,Mumbai,0
+4537,Bank Transfer,Mumbai,0
+71071,UPI,Unknown,0
+64712,Card,Unknown,0
+90455,Bank Transfer,Unknown,1
+62029,UPI,Delhi,0
+97618,Bank Transfer,Unknown,1
+98964,Card,Delhi,1
+12429,UPI,Unknown,0
+25269,UPI,Mumbai,0
+87568,UPI,Delhi,0
+34694,Card,Hyderabad,0
+77057,Bank Transfer,Delhi,0
+60731,UPI,Delhi,0
+45133,Bank Transfer,Hyderabad,0
+63233,Bank Transfer,Delhi,0
+73265,Card,Mumbai,0
+73961,UPI,Unknown,0
+52390,Bank Transfer,Hyderabad,0
+94131,UPI,Unknown,1
+31850,UPI,Mumbai,0
+95255,Card,Hyderabad,1
+40561,UPI,Unknown,0
+73900,UPI,Unknown,0
+78322,Bank Transfer,Mumbai,0
+24326,Card,Unknown,0
+6821,UPI,Mumbai,0
+56254,Bank Transfer,Delhi,0
+20709,Card,Mumbai,0
+52230,Card,Delhi,0
+73009,Bank Transfer,Hyderabad,0
+55349,Bank Transfer,Unknown,1
+48995,Bank Transfer,Mumbai,0
+94573,Bank Transfer,Mumbai,1
+5756,Bank Transfer,Unknown,1
+74620,UPI,Unknown,0
+63840,UPI,Hyderabad,0
+64409,Card,Hyderabad,0
+30084,UPI,Mumbai,0
+73922,UPI,Hyderabad,0
+6001,UPI,Delhi,0
+31652,Bank Transfer,Hyderabad,0
+91345,Card,Hyderabad,1
+31155,Card,Mumbai,0
+37785,Card,Delhi,0
+74065,Card,Hyderabad,0
+14816,UPI,Delhi,0
+11238,UPI,Delhi,0
+35398,Bank Transfer,Delhi,0
+51212,Card,Unknown,0
+23529,UPI,Unknown,0
+50300,UPI,Unknown,0
+71408,Bank Transfer,Unknown,1
+48344,Bank Transfer,Mumbai,0
+17447,Bank Transfer,Hyderabad,0
+17020,UPI,Unknown,0
+31922,UPI,Mumbai,0
+46759,Bank Transfer,Hyderabad,0
+40208,Card,Unknown,0
+89199,Bank Transfer,Hyderabad,0
+8067,Bank Transfer,Unknown,1
+11971,Bank Transfer,Mumbai,0
+94399,Bank Transfer,Delhi,1
+77552,UPI,Delhi,0
+74370,Card,Hyderabad,0
+33713,Bank Transfer,Mumbai,0
+28279,Card,Delhi,0
+52288,Card,Unknown,0
+55199,Card,Delhi,0
+35362,Bank Transfer,Hyderabad,0
+78313,UPI,Hyderabad,0
+18368,Bank Transfer,Mumbai,0
+77966,Card,Hyderabad,0
+86369,Card,Delhi,0
+60645,UPI,Delhi,0
+92922,Bank Transfer,Delhi,1
+72246,Card,Delhi,0
+72066,UPI,Mumbai,0
+40022,Card,Unknown,0
+79464,UPI,Unknown,1
+43013,UPI,Mumbai,0
+97133,Bank Transfer,Hyderabad,1
+55777,Card,Unknown,0
+49941,Bank Transfer,Hyderabad,0
+46432,Card,Unknown,0
+92162,Bank Transfer,Hyderabad,1
+95794,Card,Mumbai,1
+25132,Bank Transfer,Delhi,0
+37946,UPI,Hyderabad,0
+59574,Card,Delhi,0
+45036,Card,Hyderabad,0
+29894,UPI,Hyderabad,0
+61688,Bank Transfer,Hyderabad,0
+71084,Card,Hyderabad,0
+50431,Card,Hyderabad,0
+94497,Bank Transfer,Delhi,1
+28241,UPI,Hyderabad,0
+9174,Bank Transfer,Delhi,0
+6506,Bank Transfer,Mumbai,0
+97459,Bank Transfer,Unknown,1
+23391,Card,Hyderabad,0
+41668,UPI,Unknown,0
+97639,UPI,Delhi,1
+46951,Bank Transfer,Mumbai,0
+54923,Card,Mumbai,0
+23412,Bank Transfer,Mumbai,0
+43208,Card,Unknown,0
+67018,Card,Delhi,0
+34271,Card,Hyderabad,0
+41879,Card,Hyderabad,0
+68928,UPI,Delhi,0
+98823,Card,Unknown,1
+12511,Card,Hyderabad,0
+57109,Bank Transfer,Delhi,0
+15522,Bank Transfer,Hyderabad,0
+42568,UPI,Mumbai,0
+32471,Bank Transfer,Hyderabad,0
+57122,Card,Unknown,0
+71329,Bank Transfer,Delhi,0
+99171,UPI,Unknown,1
+51296,Bank Transfer,Delhi,0
+80454,Bank Transfer,Mumbai,0
+96874,UPI,Delhi,1
+96510,UPI,Hyderabad,1
+26815,Card,Hyderabad,0
+27705,Bank Transfer,Mumbai,0
+99953,Card,Delhi,1
+31274,Bank Transfer,Mumbai,0
+10056,Bank Transfer,Hyderabad,0
+76473,Card,Unknown,1
+69352,Bank Transfer,Mumbai,0
+62049,Bank Transfer,Unknown,1
+62746,Bank Transfer,Unknown,1
+70117,UPI,Delhi,0
+63137,Card,Mumbai,0
+89918,UPI,Unknown,1
+6648,Card,Unknown,0
+73394,Card,Delhi,0
+23277,Bank Transfer,Delhi,0
+24122,Card,Hyderabad,0
+5642,UPI,Unknown,0
+91112,UPI,Hyderabad,1
+96420,UPI,Unknown,1
+60528,Card,Hyderabad,0
+22840,UPI,Delhi,0
+59453,Card,Mumbai,0
+90453,UPI,Delhi,1
+56632,UPI,Hyderabad,0
+16152,Card,Hyderabad,0
+47176,UPI,Mumbai,0
+53520,Bank Transfer,Unknown,1
+771,Card,Hyderabad,0
+263,Card,Hyderabad,0
+41524,Card,Hyderabad,0
+53844,Bank Transfer,Mumbai,0
+70431,Card,Delhi,0
+10734,UPI,Hyderabad,0
+4898,UPI,Mumbai,0
+22520,UPI,Hyderabad,0
+29400,Card,Unknown,0
+89981,UPI,Mumbai,0
+10849,Card,Hyderabad,0
+25221,UPI,Mumbai,0
+37587,Bank Transfer,Hyderabad,0
+94047,Bank Transfer,Delhi,1
+33461,Bank Transfer,Hyderabad,0
+21323,Bank Transfer,Mumbai,0
+73030,Card,Unknown,0
+14156,UPI,Unknown,0
+28480,Bank Transfer,Unknown,1
+26135,Card,Hyderabad,0
+30720,Bank Transfer,Delhi,0
+19977,Bank Transfer,Hyderabad,0
+55416,Card,Unknown,0
+64141,Card,Mumbai,0
+53452,UPI,Unknown,0
+31011,UPI,Mumbai,0
+32884,Bank Transfer,Delhi,0
+3291,Bank Transfer,Mumbai,0
+33260,UPI,Hyderabad,0
+90636,UPI,Hyderabad,1
+64741,Card,Hyderabad,0
+49823,UPI,Mumbai,0
+3731,UPI,Hyderabad,0
+6272,Bank Transfer,Hyderabad,0
+42180,UPI,Hyderabad,0
+89197,Bank Transfer,Delhi,0
+90453,UPI,Mumbai,1
+20381,Card,Mumbai,0
+28771,UPI,Unknown,0
+51531,UPI,Mumbai,0
+91000,UPI,Delhi,1
+93061,Bank Transfer,Mumbai,1
+28702,Card,Delhi,0
+88889,UPI,Delhi,0
+51499,Bank Transfer,Mumbai,0
+23572,Card,Unknown,0
+49330,Bank Transfer,Hyderabad,0
+73716,Bank Transfer,Hyderabad,0
+7199,Card,Mumbai,0
+25531,UPI,Mumbai,0
+56592,Bank Transfer,Delhi,0
+96822,Bank Transfer,Mumbai,1
+47784,UPI,Delhi,0
+30211,UPI,Unknown,0
+64036,Card,Mumbai,0
+22714,Card,Hyderabad,0
+92360,Card,Hyderabad,1
+42091,UPI,Mumbai,0
+70576,Bank Transfer,Delhi,0
+61020,Bank Transfer,Hyderabad,0
+94394,Card,Delhi,1
+63630,UPI,Mumbai,0
+36324,Bank Transfer,Mumbai,0
+7888,Card,Hyderabad,0
+28182,Bank Transfer,Mumbai,0
+89670,Bank Transfer,Unknown,1
+76916,UPI,Unknown,1
+83688,UPI,Hyderabad,0
+16631,Bank Transfer,Unknown,1
+88440,Card,Delhi,0
+94539,UPI,Hyderabad,1
+44957,Bank Transfer,Hyderabad,0
+10242,UPI,Delhi,0
+48455,UPI,Unknown,0
+9966,UPI,Unknown,0
+70167,Bank Transfer,Unknown,1
+64127,Card,Hyderabad,0
+58006,Card,Hyderabad,0
+28238,Card,Unknown,0
+92701,UPI,Mumbai,1
+30056,Bank Transfer,Unknown,1
+76395,UPI,Delhi,0
+5539,Card,Hyderabad,0
+47341,Card,Delhi,0
+42633,Bank Transfer,Delhi,0
+28370,UPI,Hyderabad,0
+78915,Card,Mumbai,0
+39379,Bank Transfer,Unknown,1
+23988,UPI,Delhi,0
+17730,UPI,Hyderabad,0
+61163,Card,Delhi,0
+35244,Card,Unknown,0
+52261,UPI,Mumbai,0
+96818,UPI,Mumbai,1
+91174,Card,Mumbai,1
+77460,UPI,Hyderabad,0
+51079,Card,Hyderabad,0
+97761,UPI,Mumbai,1
+7079,Card,Unknown,0
+26289,Bank Transfer,Unknown,1
+42700,Card,Hyderabad,0
+59660,Card,Mumbai,0
+78140,Bank Transfer,Unknown,1
+61658,UPI,Unknown,0
+86305,Bank Transfer,Unknown,1
+7010,Card,Hyderabad,0
+57813,UPI,Mumbai,0
+46957,Bank Transfer,Delhi,0
+35064,UPI,Mumbai,0
+85767,UPI,Mumbai,0
+25327,Bank Transfer,Hyderabad,0
+6078,UPI,Unknown,0
+87627,Bank Transfer,Unknown,1
+17253,Card,Hyderabad,0
+59865,UPI,Hyderabad,0
+99184,Card,Hyderabad,1
+39171,Card,Hyderabad,0
+69619,UPI,Hyderabad,0
+9603,Bank Transfer,Delhi,0
+60803,UPI,Mumbai,0
+64479,Card,Mumbai,0
+95557,Card,Mumbai,1
+57966,Bank Transfer,Unknown,1
+17005,UPI,Delhi,0
+45938,Card,Mumbai,0
+58379,Card,Unknown,0
+89589,Card,Delhi,0
+26906,Bank Transfer,Delhi,0
+45100,Card,Unknown,0
+22268,Card,Delhi,0
+70219,UPI,Unknown,0
+38814,UPI,Mumbai,0
+54193,Card,Unknown,0
+55519,Card,Delhi,0
+49245,UPI,Mumbai,0
+77525,Bank Transfer,Mumbai,0
+93049,Bank Transfer,Hyderabad,1
+77911,Bank Transfer,Hyderabad,0
+2561,Bank Transfer,Delhi,0
+14391,Bank Transfer,Unknown,1
+46904,Bank Transfer,Unknown,1
+77071,Bank Transfer,Delhi,0
+93571,Bank Transfer,Mumbai,1
+65046,UPI,Delhi,0
+99089,Bank Transfer,Delhi,1
+84180,Bank Transfer,Mumbai,0
+61432,Bank Transfer,Unknown,1
+77894,Card,Delhi,0
+30941,UPI,Unknown,0
+48858,UPI,Delhi,0
+76372,UPI,Mumbai,0
+37743,Bank Transfer,Mumbai,0
+50508,Bank Transfer,Hyderabad,0
+44050,Card,Mumbai,0
+56949,UPI,Hyderabad,0
+28144,Bank Transfer,Delhi,0
+16097,UPI,Unknown,0
+79851,Card,Mumbai,0
+98705,Card,Mumbai,1
+24011,Card,Mumbai,0
+55633,UPI,Delhi,0
+82666,Bank Transfer,Hyderabad,0
+94970,Bank Transfer,Delhi,1
+14671,Card,Unknown,0
+94563,Bank Transfer,Delhi,1
+58041,Card,Unknown,0
+58105,UPI,Mumbai,0
+86350,Card,Unknown,1
+58812,UPI,Unknown,0
+43641,Card,Hyderabad,0
+23487,Bank Transfer,Unknown,1
+94080,Bank Transfer,Unknown,1
+49008,Card,Delhi,0
+85557,Bank Transfer,Mumbai,0
+13157,Bank Transfer,Delhi,0
+64128,Bank Transfer,Delhi,0
+55831,UPI,Mumbai,0
+24958,Bank Transfer,Mumbai,0
+48789,UPI,Unknown,0
+44738,Card,Unknown,0
+91698,Bank Transfer,Hyderabad,1
+46586,Bank Transfer,Delhi,0
+20667,Bank Transfer,Mumbai,0
+29839,Card,Unknown,0
+57904,UPI,Mumbai,0
+3854,UPI,Unknown,0
+27144,Bank Transfer,Hyderabad,0
+67360,Card,Hyderabad,0
+67012,Card,Mumbai,0
+8806,Card,Hyderabad,0
+8994,Card,Mumbai,0
+18137,Card,Unknown,0
+84086,UPI,Delhi,0
+82042,UPI,Hyderabad,0
+51712,UPI,Unknown,0
+29825,Bank Transfer,Delhi,0
+6026,Card,Delhi,0
+9596,Bank Transfer,Delhi,0
+56547,Card,Unknown,0
+29906,UPI,Unknown,0
+88299,Bank Transfer,Mumbai,0
+41421,UPI,Delhi,0
+65195,Card,Delhi,0
+22756,Card,Delhi,0
+55247,Card,Mumbai,0
+91496,UPI,Delhi,1
+49766,Card,Unknown,0
+82468,UPI,Delhi,0
+38887,Bank Transfer,Hyderabad,0
+63046,Card,Unknown,0
+21827,Card,Mumbai,0
+95181,Card,Delhi,1
+68156,Bank Transfer,Hyderabad,0
+3181,Card,Mumbai,0
+34296,UPI,Mumbai,0
+36835,UPI,Unknown,0
+80202,Card,Mumbai,0
+79678,Card,Mumbai,0
+25598,Bank Transfer,Mumbai,0
+76965,Bank Transfer,Mumbai,0
+31756,Bank Transfer,Delhi,0
+67795,Card,Delhi,0
+38000,Bank Transfer,Delhi,0
+84999,Bank Transfer,Delhi,0
+47801,UPI,Hyderabad,0
+19133,Bank Transfer,Delhi,0
+10905,UPI,Mumbai,0
+35951,UPI,Delhi,0
+26932,Bank Transfer,Delhi,0
+63537,UPI,Unknown,0
+14044,Card,Mumbai,0
+19973,Card,Delhi,0
+40472,Bank Transfer,Delhi,0
+89564,Card,Delhi,0
+15479,UPI,Hyderabad,0
+36851,Card,Delhi,0
+89922,Bank Transfer,Unknown,1
+5210,Bank Transfer,Mumbai,0
+54441,UPI,Mumbai,0
+12187,Bank Transfer,Delhi,0
+23862,Card,Delhi,0
+82717,Bank Transfer,Delhi,0
+9696,UPI,Mumbai,0
+18413,Bank Transfer,Mumbai,0
+66649,Card,Hyderabad,0
+23805,UPI,Unknown,0
+67464,Card,Hyderabad,0
+73545,UPI,Unknown,0
+78745,Bank Transfer,Hyderabad,0
+2123,UPI,Mumbai,0
+59896,UPI,Hyderabad,0
+80173,Bank Transfer,Unknown,1
+92297,Card,Delhi,1
+64529,Bank Transfer,Unknown,1
+61727,UPI,Delhi,0
+33948,Bank Transfer,Mumbai,0
+37904,UPI,Unknown,0
+15479,Bank Transfer,Hyderabad,0
+59764,Bank Transfer,Unknown,1
+27866,Card,Delhi,0
+68199,UPI,Mumbai,0
+36160,Card,Hyderabad,0
+94833,UPI,Unknown,1
+69222,Bank Transfer,Delhi,0
+16187,UPI,Hyderabad,0
+48968,Card,Mumbai,0
+23325,Card,Hyderabad,0
+95386,Card,Mumbai,1
+6743,UPI,Hyderabad,0
+93159,Card,Unknown,1
+36827,Card,Delhi,0
+11105,Card,Unknown,0
+65797,Bank Transfer,Unknown,1
+16129,Bank Transfer,Mumbai,0
+14326,UPI,Mumbai,0
+63746,UPI,Mumbai,0
+60703,Card,Unknown,0
+28831,Bank Transfer,Hyderabad,0
+69026,Card,Hyderabad,0
+6097,Card,Unknown,0
+55606,Bank Transfer,Unknown,1
+78329,Bank Transfer,Delhi,0
+49915,Bank Transfer,Mumbai,0
+42192,UPI,Mumbai,0
+62639,UPI,Unknown,0
+66177,Card,Unknown,0
+21917,UPI,Hyderabad,0
+37961,Bank Transfer,Unknown,1
+13528,Bank Transfer,Hyderabad,0
+44034,UPI,Unknown,0
+10358,Card,Delhi,0
+57875,Card,Delhi,0
+81680,UPI,Hyderabad,0
+95047,Card,Mumbai,1
+5569,Card,Delhi,0
+28954,Card,Hyderabad,0
+6356,Bank Transfer,Unknown,1
+76356,Bank Transfer,Unknown,1
+34037,UPI,Hyderabad,0
+99234,Bank Transfer,Mumbai,1
+1751,Card,Hyderabad,0
+50388,Bank Transfer,Hyderabad,0
+84830,UPI,Delhi,0
+25151,Bank Transfer,Hyderabad,0
+27486,Card,Hyderabad,0
+75154,Card,Unknown,1
+16284,UPI,Delhi,0
+33887,Bank Transfer,Unknown,1
+21721,Bank Transfer,Unknown,1
+75664,Bank Transfer,Mumbai,0
+78084,Card,Mumbai,0
+59892,UPI,Delhi,0
+45353,Bank Transfer,Delhi,0
+34151,Card,Mumbai,0
+49911,Card,Mumbai,0
+30547,Card,Mumbai,0
+84030,Bank Transfer,Mumbai,0
+30354,Bank Transfer,Mumbai,0
+84145,Bank Transfer,Unknown,1
+57518,Bank Transfer,Delhi,0
+14572,Bank Transfer,Unknown,1
+3571,Bank Transfer,Unknown,1
+95904,Bank Transfer,Hyderabad,1
+8429,Bank Transfer,Unknown,1
+34965,Bank Transfer,Mumbai,0
+46950,Card,Mumbai,0
+54320,Bank Transfer,Hyderabad,0
+93908,UPI,Hyderabad,1
+6497,Card,Hyderabad,0
+98009,Bank Transfer,Hyderabad,1
+35625,UPI,Hyderabad,0
+53172,Bank Transfer,Unknown,1
+90206,UPI,Hyderabad,1
+83920,UPI,Unknown,1
+84630,UPI,Delhi,0
+23384,UPI,Hyderabad,0
+61430,Card,Hyderabad,0
+83469,Card,Unknown,1
+25222,UPI,Delhi,0
+70653,Bank Transfer,Unknown,1
+82006,UPI,Unknown,1
+94888,Card,Hyderabad,1
+62912,Bank Transfer,Mumbai,0
+8099,Card,Mumbai,0
+22536,Card,Unknown,0
+43063,Bank Transfer,Hyderabad,0
+2196,UPI,Delhi,0
+25379,UPI,Mumbai,0
+26301,UPI,Delhi,0
+19815,UPI,Mumbai,0
+29409,Bank Transfer,Hyderabad,0
+15178,Bank Transfer,Unknown,1
+56714,Bank Transfer,Delhi,0
+5205,Card,Delhi,0
+94948,Bank Transfer,Unknown,1
+2939,UPI,Delhi,0
+69020,Card,Mumbai,0
+43719,UPI,Unknown,0
+42921,UPI,Mumbai,0
+13593,Bank Transfer,Mumbai,0

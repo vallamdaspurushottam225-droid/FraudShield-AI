@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FraudShield AI</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'fraud_detection/style.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>🛡️ FraudShield AI</h1>
+        <p>Intelligent Multi-Agent Fraud Detection System</p>
+    </header>
+
+    <main>
+
+        <h2>Welcome to FraudShield AI</h2>
+        <p>Monitor transactions and detect suspicious activities.</p>
+
+        <div class="transaction-button">
+            <a href="{% url 'add_transaction' %}">
+                + Add New Transaction
+            </a>
+        </div>
+
+        <!-- Dashboard Statistics -->
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Transactions</h3>
+                <h2>{{ total_transactions }}</h2>
+                <p>All monitored transactions</p>
+            </div>
+
+            <div class="card">
+                <h3>Fraud Transactions</h3>
+                <h2>{{ fraud_count }}</h2>
+                <p>Suspicious transactions detected</p>
+            </div>
+
+            <div class="card">
+                <h3>Genuine Transactions</h3>
+                <h2>{{ genuine_count }}</h2>
+                <p>Transactions classified as genuine</p>
+            </div>
+
+            <div class="card">
+                <h3>Agent Memory</h3>
+                <p>Previous fraud knowledge retrieved using Meko.</p>
+            </div>
+
+        </div>
+
+        <!-- Recent Transactions -->
+        <section class="transactions">
+
+            <h2>Recent Transactions</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Sender</th>
+                        <th>Receiver</th>
+                        <th>Amount</th>
+                        <th>Type</th>
+                        <th>Location</th>
+                        <th>Fraud Status</th>
+                        <th>Risk Score</th>
+                        <th>Decision Trace</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for transaction in transactions %}
+
+                    <tr>
+                        <td>{{ transaction.transaction_id }}</td>
+
+                        <td>{{ transaction.sender_account }}</td>
+
+                        <td>{{ transaction.receiver_account }}</td>
+
+                        <td>₹{{ transaction.amount|floatformat:2 }}</td>
+
+                        <td>{{ transaction.transaction_type }}</td>
+
+                        <td>{{ transaction.location }}</td>
+
+                        <td>
+                            {% if transaction.is_fraud %}
+                                <span class="fraud">FRAUD</span>
+                            {% else %}
+                                <span class="genuine">GENUINE</span>
+                            {% endif %}
+                        </td>
+
+                        <td>
+                            {{ transaction.risk_score|floatformat:2 }}%
+                        </td>
+
+                        <!-- AI Decision Trace -->
+                        <td>
+                            <details>
+                                <summary>View Decision Trace</summary>
+
+                                <div class="decision-trace">
+                                    {{ transaction.decision_reason|default:"Not evaluated" }}
+                                </div>
+                            </details>
+                        </td>
+                    </tr>
+
+                    {% empty %}
+
+                    <tr>
+                        <td colspan="9">
+                            No transactions available.
+                        </td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FraudShield AI | Powered by Django, Machine Learning and Meko</p>
+    </footer>
+
+</body>
+</html>

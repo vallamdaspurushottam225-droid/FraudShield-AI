@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Transaction | FraudShield AI</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'fraud_detection/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>🛡️ FraudShield AI</h1>
+    <p>Add New Transaction</p>
+</header>
+
+<main>
+    <h2>Transaction Details</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Submit Transaction</button>
+    </form>
+
+    <br>
+    <a href="/">Back to Dashboard</a>
+</main>
+
+</body>
+</html>
