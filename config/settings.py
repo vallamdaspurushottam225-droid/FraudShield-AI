@@ -6,9 +6,11 @@ Django settings for config project.
 from pathlib import Path
 import os
 from dotenv import load_dotenv
+from dotenv import load_dotenv
 
 # Build paths
 BASE_DIR = Path(__file__).resolve().parent.parent
+
 
 # Load environment variables from project root .env
 load_dotenv(BASE_DIR / ".env")
@@ -66,10 +68,19 @@ WSGI_APPLICATION = "config.wsgi.application"
 # YugabyteDB PostgreSQL Database
 DATABASES = {
     "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
+        "ENGINE": "django.db.backends.postgresql",
+        "NAME": os.getenv("DB_NAME"),
+        "USER": os.getenv("DB_USER"),
+        "PASSWORD": os.getenv("DB_PASSWORD"),
+        "HOST": os.getenv("DB_HOST"),
+        "PORT": os.getenv("DB_PORT"),
+        "OPTIONS": {
+            "sslmode": os.getenv("DB_SSLMODE"),
+            "sslrootcert": os.getenv("DB_SSLROOTCERT"),
+        },
     }
-}# Password validation
+}
+# Password validation
 AUTH_PASSWORD_VALIDATORS = [
     {
         "NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator",
